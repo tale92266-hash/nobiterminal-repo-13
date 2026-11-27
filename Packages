@@ -26,6 +26,75 @@ MD5sum: e925bd9e37d1cca8eddae2a42d9e58e0
 SHA1: 8b9b08feb8142a4acb425d6f7120a50621e36295
 SHA256: a98a634a45be5e1bdcb78ce210acca1cd1d3ecbfb3da995cce6699eae0ea0d1a
 
+Package: garage
+Architecture: aarch64
+Installed-Size: 36816
+Maintainer: @termux
+Version: 2.6.0-1
+Homepage: https://garagehq.deuxfleurs.fr/
+Depends: openssl-tool
+Description: S3-compatible object store for small self-hosted geo-distributed deployments
+Filename: ./garage_2.6.0-1_aarch64.deb
+Size: 8028312
+MD5sum: e3994e0a2fdafddb7ad50d77de2439f1
+SHA1: c223da915204f8cb2fd72b4c8e31e4e897851644
+SHA256: d32f4eac319cd3afa0ff6b557dfb5b9f24eb5b2b46366b59f737457b975b796f
+
+Package: gitoxide
+Architecture: aarch64
+Installed-Size: 35080
+Maintainer: @termux
+Version: 0.62.0-1
+Homepage: https://github.com/GitoxideLabs/gitoxide
+Depends: resolv-conf
+Description: Rust implementation of Git
+Filename: ./gitoxide_0.62.0-1_aarch64.deb
+Size: 9413604
+MD5sum: e038dd9aa9e7e0bd7d4d4940057ded36
+SHA1: 655ac2e107fa080cb64d4f7fd2ee8b2a983b9399
+SHA256: d632cc064c03d17c6a404744b1c6f4b668f214b49f139d4464db63bdc8a7c467
+
+Package: goreleaser
+Architecture: aarch64
+Installed-Size: 91256
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.20.3-1
+Homepage: https://goreleaser.com
+Description: Deliver Go binaries as fast and easily as possible
+Filename: ./goreleaser_2.20.3-1_aarch64.deb
+Size: 17687732
+MD5sum: 413b7f405cf927460221720f25014777
+SHA1: cb6a6478c77c283fa5caf6506a44d73693efa22b
+SHA256: a3f4b5b335ee2c81305e5d5c0dc3bcfe40c3a35ec608c0bbc0f8bfb4fcd32362
+
+Package: hcloud
+Architecture: aarch64
+Installed-Size: 20324
+Maintainer: @termux
+Version: 1.71.0-1
+Homepage: https://github.com/hetznercloud/cli
+Depends: resolv-conf
+Description: Hetzner Cloud command line client
+Filename: ./hcloud_1.71.0-1_aarch64.deb
+Size: 4830724
+MD5sum: eaba9cb73dce985a6cf35a685c301a28
+SHA1: c73b083e4b48753c549dfee80e0f4227dad19d23
+SHA256: 919e1c0d4ba6f8458e97e946686a0373e933f57b342cdc79de4da59a01494970
+
+Package: kubecolor
+Architecture: aarch64
+Installed-Size: 7064
+Maintainer: Kalle Fagerberg @applejag
+Version: 0.9.0-1
+Homepage: https://github.com/kubecolor/kubecolor
+Depends: kubectl
+Description: Colorize your kubectl output
+Filename: ./kubecolor_0.9.0-1_aarch64.deb
+Size: 2029000
+MD5sum: 3904b6b4dfc9cbf14cbe606b7a0edfa1
+SHA1: 2310cd5e1e9f5fcfd32c6a788b13926be92c379e
+SHA256: 55cd65835bdccefabf9de6bfb93efe47cf6f4e0f28616b7ce334bd52b6e826bc
+
 Package: kubo
 Architecture: aarch64
 Installed-Size: 67952
@@ -42,6 +111,19 @@ Size: 15392728
 MD5sum: 53309f491522746f5b4a16e975eee781
 SHA1: 731b5a3cabc7a792139153c11ca5e0c2c8e4e5a6
 SHA256: 68788cf6128094123ac4f3d4a069de25707c32941b8c61cd2db2b1abcbbddf8f
+
+Package: lego
+Architecture: aarch64
+Installed-Size: 71268
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.8.0-1
+Homepage: https://github.com/go-acme/lego
+Description: Let's Encrypt/ACME client and library written in Go
+Filename: ./lego_5.8.0-1_aarch64.deb
+Size: 13678012
+MD5sum: 87a8c22ab6bcc99c93852b062f435088
+SHA1: 4152e0772b0d07efe4b5fe1f94ec3af1dea9b6e2
+SHA256: 959525e4e048ead5d78474468287897a024865fbc4c1210e3e39613facce3f9d
 
 Package: libduckdb-static
 Architecture: aarch64
