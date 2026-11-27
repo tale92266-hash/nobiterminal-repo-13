@@ -67,6 +67,20 @@ MD5sum: 413b7f405cf927460221720f25014777
 SHA1: cb6a6478c77c283fa5caf6506a44d73693efa22b
 SHA256: a3f4b5b335ee2c81305e5d5c0dc3bcfe40c3a35ec608c0bbc0f8bfb4fcd32362
 
+Package: gsf-tools
+Architecture: aarch64
+Installed-Size: 100
+Maintainer: @termux
+Version: 1.14.61-1
+Homepage: https://gitlab.gnome.org/GNOME/libgsf
+Depends: libgsf (= 1.14.61-1)
+Description: Command-line tools for libgsf
+Filename: ./gsf-tools_1.14.61-1_aarch64.deb
+Size: 12692
+MD5sum: ce5b475516c4944535e3e148616882a5
+SHA1: d6423466b40ba338247314e66b35b0a4987b419c
+SHA256: 10bc0e9020787503210b4df01cf7ab6234223c5e629f400d19a50b7c01744f97
+
 Package: hcloud
 Architecture: aarch64
 Installed-Size: 20324
@@ -80,6 +94,20 @@ Size: 4830724
 MD5sum: eaba9cb73dce985a6cf35a685c301a28
 SHA1: c73b083e4b48753c549dfee80e0f4227dad19d23
 SHA256: 919e1c0d4ba6f8458e97e946686a0373e933f57b342cdc79de4da59a01494970
+
+Package: janet
+Architecture: aarch64
+Installed-Size: 792
+Maintainer: Komo @mbekkomo
+Version: 1.43.1-1
+Homepage: https://janet-lang.org
+Depends: libjanet (= 1.43.1-1)
+Description: Janet is a dialect of Lisp intended for embedding into programs and such
+Filename: ./janet_1.43.1-1_aarch64.deb
+Size: 260352
+MD5sum: 41862f7bcc1e4bb824557e0fc33fa682
+SHA1: a6e43416d29abfa554fe1c94b7a6c8568f6873f9
+SHA256: d530c75e8cd69ad8228db1a350a2c712caaca146f514cbbd0104a76a3402d8fb
 
 Package: kubecolor
 Architecture: aarch64
@@ -125,6 +153,20 @@ MD5sum: 87a8c22ab6bcc99c93852b062f435088
 SHA1: 4152e0772b0d07efe4b5fe1f94ec3af1dea9b6e2
 SHA256: 959525e4e048ead5d78474468287897a024865fbc4c1210e3e39613facce3f9d
 
+Package: libblosc2
+Architecture: aarch64
+Installed-Size: 1112
+Maintainer: @termux
+Version: 3.9.0-1
+Homepage: https://www.blosc.org
+Depends: liblz4, zlib, zstd
+Description: A blocking, shuffling and loss-less compression library
+Filename: ./libblosc2_3.9.0-1_aarch64.deb
+Size: 310904
+MD5sum: 3b5fabbb21220a56429d4cf9ab1209f1
+SHA1: 61eab4112c509d69b007c2b6242a6b5e29f73b93
+SHA256: 0298146560687d32b5a548ca58d0a8795db9c29ac633a6518d51dbab203a6f28
+
 Package: libduckdb-static
 Architecture: aarch64
 Installed-Size: 174112
@@ -153,6 +195,22 @@ MD5sum: 7e65882248fe8d18a4a10257a62c184c
 SHA1: 2e5d88377a9c16e1879c52199ae4b4f25edcdb07
 SHA256: 5dbf7b030142a1c57dc0f78a352cda23476bbb921d7c43bf187e6f0aaa40014c
 
+Package: libgeos
+Architecture: aarch64
+Installed-Size: 9724
+Maintainer: Henrik Grimler @Grimler91
+Version: 3.15.1-1
+Homepage: https://geos.osgeo.org/
+Breaks: libgeos-dev
+Depends: libc++
+Replaces: libgeos-dev
+Description: Geometry Engine, C++ port of the Java Topology Suite
+Filename: ./libgeos_3.15.1-1_aarch64.deb
+Size: 1508068
+MD5sum: 34f82dcc97c410311d271c51ace541ac
+SHA1: e006381f1ae4c71736bdbb41c52829ba6051fcb4
+SHA256: cad2093e9d79c78e1b0d6a5d7b3eea8371d863c63ccbbe80b038aecb59fad292
+
 Package: libgrpc
 Architecture: aarch64
 Installed-Size: 31040
@@ -168,6 +226,122 @@ Size: 5950460
 MD5sum: 5d1b056cd18076ce587989ae22864ab6
 SHA1: 4178f6ce188189d9502592efec9ebdda6d5f4eec
 SHA256: e48d34d7dd38cbc1d5cdfc005c6d49e132869e944bc392739c0da956736545d2
+
+Package: libgsf-static
+Architecture: aarch64
+Installed-Size: 620
+Maintainer: @termux
+Version: 1.14.61-1
+Homepage: https://gitlab.gnome.org/GNOME/libgsf
+Depends: libgsf (= 1.14.61-1)
+Description: Static libraries for libgsf
+Filename: ./libgsf-static_1.14.61-1_aarch64.deb
+Size: 106668
+MD5sum: 8454a9b78b216dfe434052dbff122cca
+SHA1: b7edde5a893a154d48b741d03d3657fe3a06c8c0
+SHA256: 5efe1d3ecdc21997751544a67c6ab914d64a68131b40a0e0f34291f67c94b971
+
+Package: libgsf
+Architecture: aarch64
+Installed-Size: 1036
+Maintainer: @termux
+Version: 1.14.61-1
+Homepage: https://gitlab.gnome.org/GNOME/libgsf
+Depends: glib, libbz2, libxml2, zlib
+Description: The G Structured File Library
+Filename: ./libgsf_1.14.61-1_aarch64.deb
+Size: 139464
+MD5sum: 1935c8131fe6ce32584d4612d68846a1
+SHA1: 8830a1ca9afd0d3ac523a73e2434d29122090d4f
+SHA256: 0002f4905f6d001ea9b1f048645c7f301c79a823e7c0abf6fda32e3c72134c6e
+
+Package: libjanet-static
+Architecture: aarch64
+Installed-Size: 1108
+Maintainer: Komo @mbekkomo
+Version: 1.43.1-1
+Homepage: https://janet-lang.org
+Depends: libjanet (= 1.43.1-1)
+Description: Static libraries for libjanet
+Filename: ./libjanet-static_1.43.1-1_aarch64.deb
+Size: 286200
+MD5sum: fb5e0bc73ba4340c3802f35f5a09376c
+SHA1: 37b399c7fcaed700c3cdeeb3d74882e1dbe86cfc
+SHA256: 65aca38a1d7cb680e030570d48973af6d23490dfe79c41f28f7deeb8be56758c
+
+Package: libjanet
+Architecture: aarch64
+Installed-Size: 968
+Maintainer: Komo @mbekkomo
+Version: 1.43.1-1
+Homepage: https://janet-lang.org
+Depends: libandroid-spawn
+Description: Development library for Janet
+Filename: ./libjanet_1.43.1-1_aarch64.deb
+Size: 291884
+MD5sum: 2ecb82c44938e1f10aff5a6b65645d9b
+SHA1: 2ae5a40fa4d1425e4b0a065d18bc31a5ec377263
+SHA256: 869d85d008e0208bb5d55900b94c03b3c35915e0789617a8090feb7f99a3b810
+
+Package: libksba-static
+Architecture: aarch64
+Installed-Size: 468
+Maintainer: @termux
+Version: 1.9.1-1
+Homepage: https://gnupg.org/related_software/libksba/
+Depends: libksba (= 1.9.1-1)
+Description: Static libraries for libksba
+Filename: ./libksba-static_1.9.1-1_aarch64.deb
+Size: 101792
+MD5sum: 7dd8f86d66d8ecd24885a77fee144d98
+SHA1: ae3d3913674baa61e7e0504e29d321b892da5239
+SHA256: dd59c703f5cd4ce79a306c3aa56aa321621cbd94f82f229d8477d6a628d4526b
+
+Package: libksba
+Architecture: aarch64
+Installed-Size: 432
+Maintainer: @termux
+Version: 1.9.1-1
+Homepage: https://gnupg.org/related_software/libksba/
+Breaks: libksba-dev
+Depends: libgpg-error
+Replaces: libksba-dev
+Description: Library for using X.509 certificates and CMS (Cryptographic Message Syntax) easily accessible
+Filename: ./libksba_1.9.1-1_aarch64.deb
+Size: 115380
+MD5sum: 28ba844a157a12b8b828190f91e79864
+SHA1: 3ffbdcaf844763c7b9df57142b175592773a9245
+SHA256: f5d7d78319c7b96ad0d84a382182b9f171272582d8d1f341c88c0e9cd4517e08
+
+Package: libmicrohttpd-static
+Architecture: aarch64
+Installed-Size: 316
+Maintainer: @termux
+Version: 1.0.11-1
+Homepage: http://www.gnu.org/software/libmicrohttpd/
+Depends: libmicrohttpd (= 1.0.11-1)
+Description: Static libraries for libmicrohttpd
+Filename: ./libmicrohttpd-static_1.0.11-1_aarch64.deb
+Size: 76744
+MD5sum: bb0509ba62e112678ccb653337c59d0e
+SHA1: 56701adb88b0c0f9c020256f3da3f7177d6db6bb
+SHA256: 88edae2f21b7b8d0dd484f27953eaae28b9b4843ec524adf8d2d47c6eb883531
+
+Package: libmicrohttpd
+Architecture: aarch64
+Installed-Size: 1020
+Maintainer: @termux
+Version: 1.0.11-1
+Homepage: http://www.gnu.org/software/libmicrohttpd/
+Breaks: libmicrohttpd-dev
+Depends: libgnutls
+Replaces: libmicrohttpd-dev
+Description: A small C library that is supposed to make it easy to run an HTTP server as part of another application
+Filename: ./libmicrohttpd_1.0.11-1_aarch64.deb
+Size: 219476
+MD5sum: c3590eb93c2cc6744b5f05d378c1c1b2
+SHA1: d476082d6bfff8590660b4bfca42575ce67ef1bc
+SHA256: 38a79d88415c394c1cdb27cbf7db5af8e2e9c04e260249d7b549f0cce8613384
 
 Package: libsimdutf
 Architecture: aarch64
