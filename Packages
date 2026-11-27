@@ -1,3 +1,56 @@
+Package: atuin
+Architecture: aarch64
+Installed-Size: 56616
+Maintainer: @termux
+Version: 18.25.1-1
+Homepage: https://atuin.sh/
+Depends: openssl
+Description: Magical shell history
+Filename: ./atuin_18.25.1-1_aarch64.deb
+Size: 14059080
+MD5sum: 08eab412fa332787293d91b140c93984
+SHA1: d0b50bd76ba066a30a9b1e8521c5d153a7199fac
+SHA256: cfe157d5aa089df2cbd5a8c8defba601ee6e59d300a459577e8257913f69458b
+
+Package: chezmoi
+Architecture: aarch64
+Installed-Size: 43164
+Maintainer: Henrik Grimler @Grimler91
+Version: 2.74.2-1
+Homepage: https://chezmoi.io
+Description: Manage your dotfiles across multiple machines
+Filename: ./chezmoi_2.74.2-1_aarch64.deb
+Size: 10894704
+MD5sum: 52ff561d9c8a95ce279b598ba5576ae7
+SHA1: 369940ed60d3965bd6b0e54cb98388cb1a37d0d5
+SHA256: 439f39336eaccc658946f2641406d69a29e1bff00fc461612377239f967c9c19
+
+Package: cloudflared
+Architecture: aarch64
+Installed-Size: 28648
+Maintainer: @termux
+Version: 2026.11.2-1
+Homepage: https://github.com/cloudflare/cloudflared
+Description: A tunneling daemon that proxies traffic from the Cloudflare network to your origins
+Filename: ./cloudflared_2026.11.2-1_aarch64.deb
+Size: 6753456
+MD5sum: 39c2968ae0a66f6c6f26a6a2011618bf
+SHA1: 3f64b68ef3e650facd4cfa6f371c58b8414b25ca
+SHA256: de5207aa49feb427a618528a4b1d39e7b52a95ff3e5de1a27cb1712622999157
+
+Package: croc
+Architecture: aarch64
+Installed-Size: 22640
+Maintainer: @termux
+Version: 1:11.6.7-1
+Homepage: https://github.com/schollz/croc
+Description: Easily and securely send things from one computer to another
+Filename: ./croc_1:11.6.7-1_aarch64.deb
+Size: 5777812
+MD5sum: a88209737674ce5f5fa440b02f969d46
+SHA1: 05c08abca0ef6fd9c58145dddbf0d3884fb56eb4
+SHA256: 45ceb188eff28ca87c507685e3563a41808d3fff30933841a2798a086c28003e
+
 Package: docker-compose
 Architecture: aarch64
 Installed-Size: 30992
@@ -12,6 +65,19 @@ MD5sum: ff1dd6a830030715975306bbf0fedb1b
 SHA1: f77cef7152604613e9da801d27544e94c7d155a7
 SHA256: 0ced52b4f795c70dfe1389d3578c04eec92772157b8f9cce8e139c034430c280
 
+Package: doctl
+Architecture: aarch64
+Installed-Size: 39472
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.11.0-1
+Homepage: https://github.com/digitalocean/doctl
+Description: The official command line interface for the DigitalOcean API
+Filename: ./doctl_2.11.0-1_aarch64.deb
+Size: 9091272
+MD5sum: 3d3120b0eab6b28baa77e56aa81f34e9
+SHA1: 922f554f347f75f68854ff2854c8d96f9dfb383d
+SHA256: 172596baf9c467dc00a4320590c5b6080962624a222e43ac29fc78b067926076
+
 Package: duckdb
 Architecture: aarch64
 Installed-Size: 52572
@@ -25,6 +91,19 @@ Size: 11207696
 MD5sum: e925bd9e37d1cca8eddae2a42d9e58e0
 SHA1: 8b9b08feb8142a4acb425d6f7120a50621e36295
 SHA256: a98a634a45be5e1bdcb78ce210acca1cd1d3ecbfb3da995cce6699eae0ea0d1a
+
+Package: dust
+Architecture: aarch64
+Installed-Size: 2596
+Maintainer: @termux
+Version: 1.2.8-1
+Homepage: https://github.com/bootandy/dust
+Description: A more intuitive version of du in rust
+Filename: ./dust_1.2.8-1_aarch64.deb
+Size: 777312
+MD5sum: d090603cc9b702bf4af587fd16e8ec62
+SHA1: 21d40b8e9e882b8e58522130c508beaba8f3cc33
+SHA256: e8ac6cd586a859f1f38295c1d7613905e5b26b6604b65f81a8c37bf5b6102e9a
 
 Package: garage
 Architecture: aarch64
