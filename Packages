@@ -12,6 +12,20 @@ MD5sum: ff1dd6a830030715975306bbf0fedb1b
 SHA1: f77cef7152604613e9da801d27544e94c7d155a7
 SHA256: 0ced52b4f795c70dfe1389d3578c04eec92772157b8f9cce8e139c034430c280
 
+Package: duckdb
+Architecture: aarch64
+Installed-Size: 52572
+Maintainer: @termux
+Version: 2.0.1-1
+Homepage: https://duckdb.org/
+Depends: libduckdb (= 2.0.1-1)
+Description: DuckDB Command Line Interface (CLI) shell
+Filename: ./duckdb_2.0.1-1_aarch64.deb
+Size: 11207696
+MD5sum: e925bd9e37d1cca8eddae2a42d9e58e0
+SHA1: 8b9b08feb8142a4acb425d6f7120a50621e36295
+SHA256: a98a634a45be5e1bdcb78ce210acca1cd1d3ecbfb3da995cce6699eae0ea0d1a
+
 Package: kubo
 Architecture: aarch64
 Installed-Size: 67952
@@ -29,6 +43,34 @@ MD5sum: 53309f491522746f5b4a16e975eee781
 SHA1: 731b5a3cabc7a792139153c11ca5e0c2c8e4e5a6
 SHA256: 68788cf6128094123ac4f3d4a069de25707c32941b8c61cd2db2b1abcbbddf8f
 
+Package: libduckdb-static
+Architecture: aarch64
+Installed-Size: 174112
+Maintainer: @termux
+Version: 2.0.1-1
+Homepage: https://duckdb.org/
+Depends: libduckdb (= 2.0.1-1)
+Description: Static libraries for libduckdb
+Filename: ./libduckdb-static_2.0.1-1_aarch64.deb
+Size: 18080552
+MD5sum: 22c249be7b4ee700344f6e49fd038a8a
+SHA1: 26af65ea6acbe5ff2a606c21e1da9f57d88f9083
+SHA256: 3cc80b43f8b387457c2ca7ac0603482a91fc85d4c25e34ee85e35bf7da9b97c3
+
+Package: libduckdb
+Architecture: aarch64
+Installed-Size: 77348
+Maintainer: @termux
+Version: 2.0.1-1
+Homepage: https://duckdb.org/
+Depends: libc++, openssl
+Description: An in-process SQL OLAP database management system
+Filename: ./libduckdb_2.0.1-1_aarch64.deb
+Size: 13904832
+MD5sum: 7e65882248fe8d18a4a10257a62c184c
+SHA1: 2e5d88377a9c16e1879c52199ae4b4f25edcdb07
+SHA256: 5dbf7b030142a1c57dc0f78a352cda23476bbb921d7c43bf187e6f0aaa40014c
+
 Package: libgrpc
 Architecture: aarch64
 Installed-Size: 31040
@@ -45,6 +87,33 @@ MD5sum: 5d1b056cd18076ce587989ae22864ab6
 SHA1: 4178f6ce188189d9502592efec9ebdda6d5f4eec
 SHA256: e48d34d7dd38cbc1d5cdfc005c6d49e132869e944bc392739c0da956736545d2
 
+Package: libsimdutf
+Architecture: aarch64
+Installed-Size: 1220
+Maintainer: @termux
+Version: 9.5.0-1
+Homepage: https://simdutf.github.io/simdutf/
+Description: Unicode validation and transcoding at billions of characters per second
+Filename: ./libsimdutf_9.5.0-1_aarch64.deb
+Size: 148848
+MD5sum: f8254226296f489f96c352784de48e0d
+SHA1: b8a973f877e93e1c94325edaf47f09883cb40fa3
+SHA256: 2d878bcff3df6a06393c564d220aa1e686b04e155745a87df90b74dd6e95f729
+
+Package: libtorrent-rasterbar
+Architecture: aarch64
+Installed-Size: 17228
+Maintainer: @termux
+Version: 2.1.3-1
+Homepage: https://libtorrent.org/
+Depends: boost, libc++, openssl, python
+Description: A feature complete C++ bittorrent implementation focusing on efficiency and scalability
+Filename: ./libtorrent-rasterbar_2.1.3-1_aarch64.deb
+Size: 3204232
+MD5sum: 99a8cb92df1200870646991cc79faed1
+SHA1: dc935bc1475750c74563adf9c77a7d3a2965c85f
+SHA256: 814ff406d09d1448bac516f8eea8f9490c6ab6e4d97407689c7cf0f0e6080433
+
 Package: libvips
 Architecture: aarch64
 Installed-Size: 3464
@@ -59,6 +128,36 @@ MD5sum: 96ffcd251b9f404dd4fc212da613c55d
 SHA1: c79003783bf6962b401e97d1a12c81d70a19f01d
 SHA256: dcf4ebd53ec948bc76064425d8b69f4d98860d4884e00b91f1c1d87995c2e01e
 
+Package: libzxing-cpp
+Architecture: aarch64
+Installed-Size: 2340
+Maintainer: @termux
+Version: 3.2.0-1
+Homepage: https://github.com/zxing-cpp/zxing-cpp
+Depends: libc++
+Description: An open-source, multi-format 1D/2D barcode image processing library implemented in C++
+Filename: ./libzxing-cpp_3.2.0-1_aarch64.deb
+Size: 813364
+MD5sum: 31d3ad7dbfcafd3f8788d91d4765270a
+SHA1: b191252dfc57474888c7ae7e60c8ff79229df01b
+SHA256: 04235176ebd2ad268584656b4d64f88eeb218219d5b7fa0f3b25be75bf5c4687
+
+Package: openexr
+Architecture: aarch64
+Installed-Size: 4924
+Maintainer: @termux
+Version: 3.5.5-1
+Homepage: https://www.openexr.com/
+Depends: imath, libc++, zlib
+Conflicts: openexr2
+Replaces: openexr2
+Description: Provides the specification and reference implementation of the EXR file format
+Filename: ./openexr_3.5.5-1_aarch64.deb
+Size: 901516
+MD5sum: f7f926d3f903452d64ab1b72430ec372
+SHA1: 8bc55a70076d03d6cce0974a85cd7666c6d4683b
+SHA256: 82f4fdb57cc83a07b4a9760a82f54f232d9d791cbf9abfe0d3c4f6ff751382dd
+
 Package: pnpm
 Architecture: aarch64
 Installed-Size: 48044
@@ -72,6 +171,20 @@ Size: 15101772
 MD5sum: 4f2712f35878c0a005bfd20cd623b6d1
 SHA1: 82fca538078d2152fb755b3f17118fb2cf89251d
 SHA256: b3a9a2c7293dc1623a8728f67eca901f330a5827db048ed04fb6d156e670cc7f
+
+Package: python-grpcio
+Architecture: aarch64
+Installed-Size: 21104
+Maintainer: @termux
+Version: 1.85.4-1
+Homepage: https://grpc.io/
+Depends: abseil-cpp, c-ares, ca-certificates, libc++, libre2, openssl, python, python-pip, zlib
+Description: High performance, open source, general RPC framework that puts mobile and HTTP/2 first
+Filename: ./python-grpcio_1.85.4-1_aarch64.deb
+Size: 3954448
+MD5sum: 65b21347db8f27bd0e74dab4d76b2662
+SHA1: 76252d8611455c63d88d3a6db6d05d86a5e77d76
+SHA256: 653093e0a4fc03e56213b05363db7fd3d4308122b0074c11b9bd4ae71b5aa458
 
 Package: python-lxml
 Architecture: aarch64
