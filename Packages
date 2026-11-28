@@ -444,6 +444,34 @@ MD5sum: eb189816f8be4d45ae490bf9232fd18d
 SHA1: d00593d4ceb483659e22213ab281b544323c51fb
 SHA256: b41e9533fa09758ac097e7cd22bc287f1d2775ab6b71aa74b0dcd27367b5c2a2
 
+Package: goose
+Architecture: aarch64
+Installed-Size: 45188
+Maintainer: @termux
+Version: 3.30.2-1
+Homepage: https://pressly.github.io/goose
+Description: A database migration tool. Supports SQL migrations and Go functions.
+Filename: ./goose_3.30.2-1_aarch64.deb
+Size: 9895696
+MD5sum: abde7d8e71655b91d9627dedd5c9c431
+SHA1: 0199723b02ad08ff5ce9161e6a19cf50c99cf32d
+SHA256: 4e52c531f79f8298c3877197a3a0718c52d91af8a825145ed3b604766f1fcb40
+
+Package: gopass
+Architecture: aarch64
+Installed-Size: 28252
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 1.17.5-1
+Homepage: https://github.com/gopasspw/gopass
+Depends: git, gnupg
+Suggests: termux-api, openssh
+Description: The slightly more awesome standard unix password manager for teams
+Filename: ./gopass_1.17.5-1_aarch64.deb
+Size: 8417764
+MD5sum: 092ac54f9c5a3d239b7f7c3894ada35e
+SHA1: 72d35b06c4a7b6b8dc35ffbbc02c692e5da5a23d
+SHA256: c476942f68571ae9e54cfb3cbebdaa6b798aa2d481fb63729a3f1149c2e0e2cf
+
 Package: goreleaser
 Architecture: aarch64
 Installed-Size: 91256
@@ -456,6 +484,19 @@ Size: 17687732
 MD5sum: 413b7f405cf927460221720f25014777
 SHA1: cb6a6478c77c283fa5caf6506a44d73693efa22b
 SHA256: a3f4b5b335ee2c81305e5d5c0dc3bcfe40c3a35ec608c0bbc0f8bfb4fcd32362
+
+Package: gotests
+Architecture: aarch64
+Installed-Size: 13416
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 1.10.0-1
+Homepage: https://github.com/cweill/gotests
+Description: Generates Go tests from your source code
+Filename: ./gotests_1.10.0-1_aarch64.deb
+Size: 3504460
+MD5sum: 732fed1bdf2d710050c3ac8eea4d9c9f
+SHA1: 00449b1a762bef12998c4ba6008a663fb108aeda
+SHA256: 7d1ec7e7a61e2e1e85b5ca2c971c1185c92085c4e7bca342fafab70834de698b
 
 Package: gsf-tools
 Architecture: aarch64
@@ -471,6 +512,19 @@ MD5sum: ce5b475516c4944535e3e148616882a5
 SHA1: d6423466b40ba338247314e66b35b0a4987b419c
 SHA256: 10bc0e9020787503210b4df01cf7ab6234223c5e629f400d19a50b7c01744f97
 
+Package: gurk
+Architecture: aarch64
+Installed-Size: 29116
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.11.0-1
+Homepage: https://github.com/boxdot/gurk-rs
+Description: Signal messenger client for terminal
+Filename: ./gurk_0.11.0-1_aarch64.deb
+Size: 7082452
+MD5sum: 2072388906bb7d99ad3dc832cd5a9889
+SHA1: 994c820eaf8cff7ed9f1fa19bd1ca854ba3ec5be
+SHA256: eebbfeeb408a4d927b88b680abcabd55fefe6d9b7dd33fc2bec0403f403c50ec
+
 Package: hcloud
 Architecture: aarch64
 Installed-Size: 20324
@@ -484,6 +538,50 @@ Size: 4830724
 MD5sum: eaba9cb73dce985a6cf35a685c301a28
 SHA1: c73b083e4b48753c549dfee80e0f4227dad19d23
 SHA256: 919e1c0d4ba6f8458e97e946686a0373e933f57b342cdc79de4da59a01494970
+
+Package: hk
+Architecture: aarch64
+Installed-Size: 26304
+Maintainer: @termux
+Version: 2.14.0-1
+Homepage: https://hk.jdx.dev/
+Depends: git, zlib
+Description: A tool for managing git hooks
+Filename: ./hk_2.14.0-1_aarch64.deb
+Size: 6843196
+MD5sum: 9db6a50349da68c91cb4d44072b4bb91
+SHA1: d909c938da6289af26430cf5db73d8fbe56da46a
+SHA256: bd28cb44cc853e5c6d437f46c2d3d0de6f244a497b25f69b5df7d941669e4273
+
+Package: iperf3-static
+Architecture: aarch64
+Installed-Size: 344
+Maintainer: @termux
+Version: 3.22.1-1
+Homepage: https://github.com/esnet/iperf
+Depends: iperf3 (= 3.22.1-1)
+Description: Static libraries for iperf3
+Filename: ./iperf3-static_3.22.1-1_aarch64.deb
+Size: 71980
+MD5sum: 23433696aea3894455f05168e3d20c5e
+SHA1: a4955c642ea426dedddcdc8cfb71395b961ae0d1
+SHA256: cc03de333b5e3d5cd773233d564df2a9c236f3277bdaa887a3ae8e07156b6c99
+
+Package: iperf3
+Architecture: aarch64
+Installed-Size: 308
+Maintainer: @termux
+Version: 3.22.1-1
+Homepage: https://github.com/esnet/iperf
+Breaks: iperf3-dev
+Depends: openssl
+Replaces: iperf3-dev
+Description: TCP, UDP, and SCTP network bandwidth measurement tool
+Filename: ./iperf3_3.22.1-1_aarch64.deb
+Size: 83876
+MD5sum: faa2f6801fbe8f4013ad390aa73bccdc
+SHA1: 67773e6b8e0dc259b4ba57cb6c7bdc6d87aa1140
+SHA256: e112c65e23e75db53e0ca9c22a97fb479f37cc6c0663f22e10120aef67358932
 
 Package: janet
 Architecture: aarch64
