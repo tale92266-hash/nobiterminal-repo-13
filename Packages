@@ -196,6 +196,20 @@ MD5sum: 25856e633dbfb612f61aa80b27ede1ea
 SHA1: 24a324c3ea774cd0347e8324544af9657f7bc4fe
 SHA256: 607372bfa503927fbce2af34488a12d2e7b9c3205f34ebc637b86296e5c5c56c
 
+Package: codon
+Architecture: aarch64
+Installed-Size: 220436
+Maintainer: @termux
+Version: 0.20.8-1
+Homepage: https://github.com/exaloop/codon
+Depends: libc++, libxml2, zlib, zstd
+Description: A high-performance, zero-overhead, extensible Python compiler using LLVM
+Filename: ./codon_0.20.8-1_aarch64.deb
+Size: 37444812
+MD5sum: 238b253f665e6212fb481859a6753037
+SHA1: b1cb00fdb059aadee69f7951ba1077cb54a1af65
+SHA256: 59f6d62c2e044effa7702ed2ab6ee7b3fb8a974f1610196402b1360b08e4c4c4
+
 Package: croc
 Architecture: aarch64
 Installed-Size: 22640
