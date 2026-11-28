@@ -1706,3 +1706,74 @@ Size: 1961628
 MD5sum: 3de214477c45a401a921b4226d35e1bb
 SHA1: 5526b87280c830b6e79ff0c6189cc1851dc7ff06
 SHA256: f7a32710b471518ed93d1ec24f2f84b8a451e86fc0a41f7f63a2adbcad61d1bc
+
+Package: vulkan-loader-generic
+Architecture: aarch64
+Installed-Size: 656
+Maintainer: @termux
+Version: 1.4.369-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Loader
+Conflicts: vulkan-loader-android
+Recommends: vulkan-icd
+Provides: vulkan-loader-android
+Description: Vulkan Loader
+Filename: ./vulkan-loader-generic_1.4.369-1_aarch64.deb
+Size: 144672
+MD5sum: e025bd26f1ecc0a5d48bfb66d9eeaf40
+SHA1: 5a9b00f77faba3df145bb9afa559e2dccdc5e4f6
+SHA256: df2e2cb3fb3cf629f0bcb4b06cc4ddb95337707c5f18ededcb1e1b9c6e929842
+
+Package: vulkan-tools
+Architecture: aarch64
+Installed-Size: 2252
+Maintainer: @termux
+Version: 1.4.369-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Tools
+Depends: libc++, libwayland, libx11, libxcb, vulkan-loader
+Description: Vulkan Tools and Utilities
+Filename: ./vulkan-tools_1.4.369-1_aarch64.deb
+Size: 409248
+MD5sum: e4a9ac8b595d66f7a8ca653a0b38dd50
+SHA1: 05185ef1d73e91b96a71387ed420230524ab13a5
+SHA256: da36f65a51a44f47f160f39100d42dd5bce02bf522fb22e59c68944409c3ee8f
+
+Package: vulkan-utility-libraries
+Architecture: aarch64
+Installed-Size: 8416
+Maintainer: @termux
+Version: 1.4.369-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Utility-Libraries
+Description: Utility Libraries for Vulkan
+Filename: ./vulkan-utility-libraries_1.4.369-1_aarch64.deb
+Size: 643176
+MD5sum: 302935f9dc517ae967c382da3dc72067
+SHA1: 9b7066d9ddacbbf47fefbda64e3ed48d1a70b75d
+SHA256: d4c70fc72010306594eda17a6cc5682abc9961de1317ce64bc2e99628eadfc7c
+
+Package: walk
+Architecture: aarch64
+Installed-Size: 10388
+Maintainer: @termux
+Version: 1.14.0-1
+Homepage: https://github.com/antonmedv/walk
+Breaks: llama (<< 1.4.0-2)
+Replaces: llama (<< 1.4.0-2)
+Description: A terminal file manager
+Filename: ./walk_1.14.0-1_aarch64.deb
+Size: 2466460
+MD5sum: a1296777b3654319f9f83e22b3112650
+SHA1: 78f427f997e24e9e72bbfb9367425425974a85d7
+SHA256: ed7746b23e5f500ad6eb59149716273784d383b33299eae28bd5a1a1a452c984
+
+Package: zrok2
+Architecture: aarch64
+Installed-Size: 103920
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 2.0.11-1
+Homepage: https://zrok.io/
+Description: An open source sharing solution built on OpenZiti
+Filename: ./zrok2_2.0.11-1_aarch64.deb
+Size: 22615484
+MD5sum: 9140c8e5d2038d0e74d46fc570de37ae
+SHA1: c9a9e21829bf51e6159fcca8c036d8e16d99ab69
+SHA256: 519a24bce68ff8dda8e9b8b9c1770a29441a28c6a09a81dfb2d5c7e6e76b96f3
