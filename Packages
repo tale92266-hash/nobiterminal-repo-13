@@ -1304,6 +1304,37 @@ MD5sum: 1c9fa4832821ebd2a96cc2009b1c4749
 SHA1: 95c3529492b65236320dfd2d19e8b073fd8eded2
 SHA256: 5a16b05e3b4a6ecbadbd4ce9c706340d5f3e46cd38570c3750451917b9d2d5d7
 
+Package: pikiwidb-static
+Architecture: aarch64
+Installed-Size: 316
+Maintainer: @termux
+Version: 3.5.7-1
+Homepage: https://github.com/OpenAtomFoundation/pikiwidb
+Depends: pikiwidb (= 3.5.7-1)
+Description: Static libraries for pikiwidb
+Filename: ./pikiwidb-static_3.5.7-1_aarch64.deb
+Size: 70696
+MD5sum: 83bfaa6a41af2a3059df82bb31c86c86
+SHA1: 6c92dcfbfa31d1245d2054c683ee1ac4ce975299
+SHA256: c8da4061a0e3fe02123f73969f84b02f560c15a0690c8bb15c4a86aeba1e961d
+
+Package: pikiwidb
+Architecture: aarch64
+Installed-Size: 4084
+Maintainer: @termux
+Version: 3.5.7-1
+Homepage: https://github.com/OpenAtomFoundation/pikiwidb
+Breaks: pika
+Depends: abseil-cpp, fmt, gflags, google-glog, libc++, libprotobuf, librocksdb, zlib
+Conflicts: pika
+Replaces: pika
+Description: Redis-Compatible database developed by Qihoo's infrastructure team
+Filename: ./pikiwidb_3.5.7-1_aarch64.deb
+Size: 952632
+MD5sum: 2a7ab931e091201d5c0a5e4330110fde
+SHA1: 0439be0280ab7c71c2b134f28f6d949b8e2b91cc
+SHA256: 8d2334057de0c40c709b334509e6d0870a8e378c49f6946a6288ec069be3899a
+
 Package: pnpm
 Architecture: aarch64
 Installed-Size: 48044
@@ -1317,6 +1348,22 @@ Size: 15101772
 MD5sum: 4f2712f35878c0a005bfd20cd623b6d1
 SHA1: 82fca538078d2152fb755b3f17118fb2cf89251d
 SHA256: b3a9a2c7293dc1623a8728f67eca901f330a5827db048ed04fb6d156e670cc7f
+
+Package: profanity
+Architecture: aarch64
+Installed-Size: 2132
+Maintainer: Oliver Schmidhauser @Neo-Oli
+Version: 0.20.0-1
+Homepage: https://profanity-im.github.io
+Breaks: profanity-dev
+Depends: glib, gpgme, libandroid-support, libassuan, libcurl, libgcrypt, libgpg-error, libotr, libsignal-protocol-c, libsqlite, libstrophe, lua54, ncurses, readline
+Replaces: profanity-dev
+Description: Profanity is a console based XMPP client written in C using ncurses and libstrophe, inspired by Irssi
+Filename: ./profanity_0.20.0-1_aarch64.deb
+Size: 402900
+MD5sum: 6a48bab6b8c8613c300d8c8c6720fc5c
+SHA1: 607345b4ee671ac755c284ca2321e50c65f7671e
+SHA256: 0f1d3ba5bdd195416d36bed0742286331e4446248a8341d55194260e6a55b734
 
 Package: python-ctranslate2
 Architecture: aarch64
@@ -1359,3 +1406,72 @@ Size: 1056360
 MD5sum: c8d1480514aa2987953400c12ba2caf0
 SHA1: b7cd3c83389a7fe0f95b9640bc83a07be17541bb
 SHA256: 0a6257137f8d23cf57e122b7d691c1b05b4f83ad6db6b84c908d892d4d65dedf
+
+Package: python-rpds-py
+Architecture: aarch64
+Installed-Size: 840
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2026.11.1-1
+Homepage: https://github.com/crate-py/rpds
+Depends: python, python-pip
+Description: Python bindings to Rust's persistent data structures (rpds)
+Filename: ./python-rpds-py_2026.11.1-1_aarch64.deb
+Size: 236744
+MD5sum: e377f6341a8eb977dd3ca75af1126cc8
+SHA1: 5aa41efec81d98684a173f505d822d443dea0898
+SHA256: 85325e7c029666ee887ec7dd114149595adff7c3d039a26eae8366f771449456
+
+Package: railway-cli
+Architecture: aarch64
+Installed-Size: 16648
+Maintainer: @termux
+Version: 5.76.2-1
+Homepage: https://railway.com/
+Description: This is the command line interface for Railway
+Filename: ./railway-cli_5.76.2-1_aarch64.deb
+Size: 6607316
+MD5sum: a33eb83e104fbe6235c20b53bae52c79
+SHA1: 1e5a25def1d91554487c1c73ef16fb1d903d278a
+SHA256: 42ab52b66896c3fa7dc20860249e1977ee23bac391b59b0240e70ba9e9f2b008
+
+Package: recoll-python
+Architecture: aarch64
+Installed-Size: 244
+Maintainer: @termux
+Version: 1.46.0-1
+Homepage: https://www.recoll.org/
+Depends: python, recoll (= 1.46.0-1)
+Description: Python interface for Recoll
+Filename: ./recoll-python_1.46.0-1_aarch64.deb
+Size: 59356
+MD5sum: c68ed80b202c6f4030fb56f6f23c472c
+SHA1: d01ec1aa805f5514e4f731e45619428a6aef46b3
+SHA256: f8619e5a5de42c3805c09a08f5fc444224cdac676eeef1ed2e3950f4d876b47b
+
+Package: recoll
+Architecture: aarch64
+Installed-Size: 4956
+Maintainer: @termux
+Version: 1.46.0-1
+Homepage: https://www.recoll.org/
+Depends: aspell, jsoncpp, libc++, libiconv, libmagic, libxapian, libxml2, libxslt, zlib
+Description: Full-text search for your desktop
+Filename: ./recoll_1.46.0-1_aarch64.deb
+Size: 1239276
+MD5sum: 59fc169278e96cd836dda27b8821efbf
+SHA1: 4e99b79a53cdaac3589c13fc30698deef473bce5
+SHA256: 6146641c8f0fcaf79ab4285135fecc2035a073c5c2ed64e750a50c2d81a90af4
+
+Package: remind
+Architecture: aarch64
+Installed-Size: 3124
+Maintainer: @termux
+Version: 1:06.03.09-1
+Homepage: https://dianne.skoll.ca/projects/remind/
+Depends: libandroid-glob
+Description: Sophisticated calendar and alarm program
+Filename: ./remind_1:06.03.09-1_aarch64.deb
+Size: 326628
+MD5sum: 005a895881ef02d07554f67f543ee3ab
+SHA1: e7bc0bdc3ccdea4c95436cb5176b831556634305
+SHA256: c691706e9eb427652a8bfaf894253f88397cc191371c3b364556117a8c2d5606
