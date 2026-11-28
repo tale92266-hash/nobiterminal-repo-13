@@ -391,6 +391,20 @@ MD5sum: c86dc936c36f48d18883d7df8d8770f8
 SHA1: abd549c4aa411f2fdce8634b4ff8bfd45923ea10
 SHA256: 25790ca1c1883b7b10898b1b00bc4e0e031107680d0d60f6ac48a2d59918f48c
 
+Package: forestdb-dump
+Architecture: aarch64
+Installed-Size: 368
+Maintainer: @termux
+Version: 7.0.5-1
+Homepage: https://github.com/couchbase/forestdb
+Depends: libforestdb (= 7.0.5-1)
+Description: ForestDB dump tool
+Filename: ./forestdb-dump_7.0.5-1_aarch64.deb
+Size: 140640
+MD5sum: 48818634c2ecefb07da82e4facd1a167
+SHA1: c1e542f334785811ecc92d9467cd65433dc2dcda
+SHA256: 013e6499d421356b322745dda8ff4c65f091fdb3f3abbf1f57111f03421a04bf
+
 Package: fx
 Architecture: aarch64
 Installed-Size: 15908
@@ -724,6 +738,20 @@ Size: 13904832
 MD5sum: 7e65882248fe8d18a4a10257a62c184c
 SHA1: 2e5d88377a9c16e1879c52199ae4b4f25edcdb07
 SHA256: 5dbf7b030142a1c57dc0f78a352cda23476bbb921d7c43bf187e6f0aaa40014c
+
+Package: libforestdb
+Architecture: aarch64
+Installed-Size: 528
+Maintainer: @termux
+Version: 7.0.5-1
+Homepage: https://github.com/couchbase/forestdb
+Depends: libsnappy
+Description: A key-value storage engine
+Filename: ./libforestdb_7.0.5-1_aarch64.deb
+Size: 169148
+MD5sum: 1c0656350db0d49afe66d161f940878c
+SHA1: 71e400afec064ce4d5ceee5b75158628faab250b
+SHA256: 7fd8bce439634d13ebc33776ae4cc992f887db58aa0a22be398f879084a4cbac
 
 Package: libgeos
 Architecture: aarch64
