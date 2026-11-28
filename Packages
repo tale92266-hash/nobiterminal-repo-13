@@ -1626,3 +1626,83 @@ Size: 16356224
 MD5sum: 8649679fc56bf76497169d84386da825
 SHA1: d446cd3ccf10b083c5171135cf0b498ac31c9264
 SHA256: 81a0adae8a69743f307618db71734d121340340fefe8f965232876d2ceb89ef7
+
+Package: txr
+Architecture: aarch64
+Installed-Size: 4396
+Maintainer: Jules Amonith <examosa@fastmail.com>
+Version: 303-1
+Homepage: https://www.nongnu.org/txr/
+Depends: libffi, zlib
+Description: Data munging language and pattern matching tool
+Filename: ./txr_303-1_aarch64.deb
+Size: 1420184
+MD5sum: d8120b7665ca763deb3a0f18cc753d77
+SHA1: 98fad22a7a9cba7f83c0f4423140156845138a4e
+SHA256: ff7ef30e6ed5ee0bb3eb655682ecb16fc8ccfb782ce04b3733046fa4ba6e4be0
+
+Package: ty
+Architecture: aarch64
+Installed-Size: 30608
+Maintainer: @termux
+Version: 0.0.112-1
+Homepage: https://github.com/astral-sh/ty
+Description: An extremely fast Python type checker and language server, written in Rust
+Filename: ./ty_0.0.112-1_aarch64.deb
+Size: 9817532
+MD5sum: ccecea9c4219656798fa60601334d2bd
+SHA1: bfcbc49ededc0d97d898699b61aac0761cc58b36
+SHA256: 1283fa5567421da83b813505de13a2e332cd059ed576a48d55d14bb2575d10c0
+
+Package: upx
+Architecture: aarch64
+Installed-Size: 3412
+Maintainer: @termux
+Version: 5.3.1-1
+Homepage: https://upx.github.io/
+Depends: libc++
+Description: the Ultimate Packer for eXecutables
+Filename: ./upx_5.3.1-1_aarch64.deb
+Size: 713892
+MD5sum: 5f3bb8d8a2d9b8b74e878e2bbd6f53fa
+SHA1: 5020973f82c25e06685eeec51a9d64de3753be85
+SHA256: ce4d0ec8d80ba7f76a5a59bcf444f81fd7de34c3ebec06523ed7903e5fedb3a6
+
+Package: uutils-coreutils
+Architecture: aarch64
+Installed-Size: 13232
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.13.0-1
+Homepage: https://uutils.org/
+Description: Cross-platform Rust rewrite of the GNU coreutils
+Filename: ./uutils-coreutils_0.13.0-1_aarch64.deb
+Size: 3626544
+MD5sum: 663ab7d3f358b48796ab7100806d838e
+SHA1: 5eb375c85d8ec3532686e9f127d7afb7b59afd12
+SHA256: a1e595e7f6f6bdc954dd8533014582ba3f973b2c9955a1995e52d92a2d2fc638
+
+Package: vale
+Architecture: aarch64
+Installed-Size: 30104
+Maintainer: @termux
+Version: 3.29.0-1
+Homepage: https://vale.sh
+Description: A syntax-aware linter for prose built with speed and extensibility in mind
+Filename: ./vale_3.29.0-1_aarch64.deb
+Size: 7921796
+MD5sum: 9c9e9e7525ba6e790f9fca6f946987bd
+SHA1: 7ad5d31e6838e84f0d0e681d11bd4d8b8a5440cc
+SHA256: 10764bf7f6e4bb0bc3acabb98e3d4d58bdb9fd72ba88d52ac517f96ea279f081
+
+Package: vulkan-headers
+Architecture: all
+Installed-Size: 41868
+Maintainer: @termux
+Version: 1.4.369-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Headers
+Description: Vulkan Header files and API registry
+Filename: ./vulkan-headers_1.4.369-1_all.deb
+Size: 1961628
+MD5sum: 3de214477c45a401a921b4226d35e1bb
+SHA1: 5526b87280c830b6e79ff0c6189cc1851dc7ff06
+SHA256: f7a32710b471518ed93d1ec24f2f84b8a451e86fc0a41f7f63a2adbcad61d1bc
