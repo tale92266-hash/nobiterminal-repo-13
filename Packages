@@ -1,3 +1,18 @@
+Package: abseil-cpp
+Architecture: aarch64
+Installed-Size: 9568
+Maintainer: @termux
+Version: 20260817.0-2
+Homepage: https://abseil.io/
+Depends: libc++
+Conflicts: libgrpc (<< 1.52.0-1)
+Description: Abseil C++ Common Libraries
+Filename: ./abseil-cpp_20260817.0-2_aarch64.deb
+Size: 1214476
+MD5sum: 235a5860135f0e5daa4864000c5b3555
+SHA1: 3fed63597970720b8809ad77625ead53cf42afa7
+SHA256: 6bc31c143765979a646d56dcc87d06aae007fff07b23500cff5b8c81962ade93
+
 Package: algernon
 Architecture: aarch64
 Installed-Size: 54960
