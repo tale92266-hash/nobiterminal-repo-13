@@ -209,6 +209,21 @@ MD5sum: a88209737674ce5f5fa440b02f969d46
 SHA1: 05c08abca0ef6fd9c58145dddbf0d3884fb56eb4
 SHA256: 45ceb188eff28ca87c507685e3563a41808d3fff30933841a2798a086c28003e
 
+Package: crystal
+Architecture: aarch64
+Installed-Size: 30656
+Maintainer: @HertzDevil
+Version: 1.22.3-3
+Homepage: https://crystal-lang.org
+Depends: libc++, libffi, libgc, libgmp, libiconv, libllvm (<< 22), libxml2, libyaml, openssl, pcre2, zlib
+Recommends: clang, make, pkg-config
+Description: Fast and statically typed, compiled language with Ruby-like syntax
+Filename: ./crystal_1.22.3-3_aarch64.deb
+Size: 4751220
+MD5sum: 848fcb515784924d797ca6427284cdd0
+SHA1: da69ee889e1d8df113ca595c1a377c5b0628d2ac
+SHA256: 51fb8ab28c86335f9e1d20881f61cb49087293c9659c6233d101fa077bce6ae1
+
 Package: ctags
 Architecture: aarch64
 Installed-Size: 3624
