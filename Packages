@@ -1,3 +1,46 @@
+Package: algernon
+Architecture: aarch64
+Installed-Size: 54960
+Maintainer: @termux
+Version: 1.18.0-1
+Homepage: https://algernon.roboticoverlords.org/
+Description: Small self-contained web server with Lua, Markdown, QUIC, Redis and PostgreSQL support
+Filename: ./algernon_1.18.0-1_aarch64.deb
+Size: 13621204
+MD5sum: f7e5e71d8c31b6c1dffc7ad174409eb7
+SHA1: dba9f5f4100b5e996ef65ac3bcc4de5cdd6c3cb9
+SHA256: af6255e0598c795ced89f705ee5d6803f7bd706de4c16fca49b1ce6e33decaed
+
+Package: astyle
+Architecture: aarch64
+Installed-Size: 1064
+Maintainer: @termux
+Version: 3.6.28-1
+Homepage: https://astyle.sourceforge.net/
+Description: Source code formatter for C-like programming languages
+Filename: ./astyle_3.6.28-1_aarch64.deb
+Size: 220572
+MD5sum: 081e2f4d1cb3b3d007f5919fd8018177
+SHA1: 05d1e2d6b8372419fecf9c487a2ad1012268fa8e
+SHA256: d361f609d703e1c1263dca10986092ffbf2786c01908f8fc01f6846c7a96bbc5
+
+Package: at-spi2-core
+Architecture: aarch64
+Installed-Size: 3388
+Maintainer: @termux
+Version: 2.62.2-1
+Homepage: https://wiki.gnome.org/Accessibility
+Breaks: at-spi2-atk (<< 2.46.0), atk (<< 2.46.0), libatk
+Depends: dbus, glib, libx11, libxi, libxtst
+Replaces: at-spi2-atk (<< 2.46.0), atk (<< 2.46.0), libatk
+Provides: at-spi2-atk, atk
+Description: Assistive Technology Service Provider Interface (AT-SPI)
+Filename: ./at-spi2-core_2.62.2-1_aarch64.deb
+Size: 354664
+MD5sum: 1412502b73288691710b4582cdcb39f1
+SHA1: 25622f1ff1f826cea7289ed0af6edae887c7f0c8
+SHA256: 2b8b1958ea2c26367f0ac4a74c05035ea97b02837f8e2f27d38d6fba536f21f0
+
 Package: atuin
 Architecture: aarch64
 Installed-Size: 56616
@@ -11,6 +54,64 @@ Size: 14059080
 MD5sum: 08eab412fa332787293d91b140c93984
 SHA1: d0b50bd76ba066a30a9b1e8521c5d153a7199fac
 SHA256: cfe157d5aa089df2cbd5a8c8defba601ee6e59d300a459577e8257913f69458b
+
+Package: b3sum
+Architecture: aarch64
+Installed-Size: 996
+Maintainer: @termux
+Version: 1.8.8-1
+Homepage: https://github.com/BLAKE3-team/BLAKE3/tree/master/b3sum
+Description: A command line utility for calculating BLAKE3 hashes, similar to Coreutils tools like b2sum or md5sum
+Filename: ./b3sum_1.8.8-1_aarch64.deb
+Size: 331344
+MD5sum: d263899f0f8265b7482d742f9dfcb6d5
+SHA1: 2f5991f9810cbeab6466e5c4304889e5c50f768a
+SHA256: 8917ad1755324d009a3c3a4a913cd3346d6ec5a0c2176933882e6574cede1f28
+
+Package: calcurse-caldav
+Architecture: aarch64
+Installed-Size: 56
+Maintainer: @termux
+Version: 4.9.1-1
+Homepage: https://calcurse.org/
+Depends: python, python-pip, calcurse (= 4.9.1-1)
+Breaks: calcurse (<< 4.7.1-1)
+Replaces: calcurse (<< 4.7.1-1)
+Description: Sync calcurse with remote caldav calendar
+Filename: ./calcurse-caldav_4.9.1-1_aarch64.deb
+Size: 8032
+MD5sum: ed35a2b38401b34c0583bc93e8d54fe0
+SHA1: be62a6d80497203216c5fe76ebb0789e646e1de4
+SHA256: bd29cc2ceb85da383466604dd4211c1364d23faf448a7865f599a1b944f21e8b
+
+Package: calcurse
+Architecture: aarch64
+Installed-Size: 1176
+Maintainer: @termux
+Version: 4.9.1-1
+Homepage: https://calcurse.org/
+Depends: libandroid-support, ncurses
+Recommends: calcurse-caldav
+Description: calcurse is a calendar and scheduling application for the command line
+Filename: ./calcurse_4.9.1-1_aarch64.deb
+Size: 157084
+MD5sum: 097a57b968da7f82e84f5910f18e1e68
+SHA1: edd9fce2b7cb515637ef041f9e4cc376ec336a93
+SHA256: fc06a668ba2cc0b3512f0dcd55662da71b39779b624f81728b830c7d62af8ffa
+
+Package: cargo-binstall
+Architecture: aarch64
+Installed-Size: 9924
+Maintainer: @termux
+Version: 1.28.0-1
+Homepage: https://github.com/cargo-bins/cargo-binstall
+Depends: resolv-conf
+Description: Tool to fetch and install precompiled musl-based static binaries from the Rust ecosystem
+Filename: ./cargo-binstall_1.28.0-1_aarch64.deb
+Size: 3678648
+MD5sum: ee516c10197fdefcf365538864d2410a
+SHA1: d2282ae23d2cc31729963ba4963af9c7c29dcf51
+SHA256: 6f48d04f262a28f75824a5d4edb748f3f5bbf65312db1be2575726cd30e68774
 
 Package: chezmoi
 Architecture: aarch64
