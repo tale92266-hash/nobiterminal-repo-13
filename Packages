@@ -583,6 +583,20 @@ MD5sum: faa2f6801fbe8f4013ad390aa73bccdc
 SHA1: 67773e6b8e0dc259b4ba57cb6c7bdc6d87aa1140
 SHA256: e112c65e23e75db53e0ca9c22a97fb479f37cc6c0663f22e10120aef67358932
 
+Package: jackett
+Architecture: aarch64
+Installed-Size: 14544
+Maintainer: @termux
+Version: 0.25.39-1
+Homepage: https://github.com/jackett/jackett
+Depends: aspnetcore-runtime-10.0, dotnet-host, dotnet-runtime-10.0
+Description: API Support for your favorite torrent trackers
+Filename: ./jackett_0.25.39-1_aarch64.deb
+Size: 3129236
+MD5sum: ef831dbecfbdf54a7c7dde3587c3335b
+SHA1: 6afef2a4b9cb721bae9090bee06857a048c2d9e9
+SHA256: f7441bfd39004d3e854a9f0bd20d535e4f822390c96b00a8881e1b6a4845b67d
+
 Package: janet
 Architecture: aarch64
 Installed-Size: 792
@@ -996,6 +1010,74 @@ Size: 2416460
 MD5sum: f01dda5a5432ff04a3b878affaf7b139
 SHA1: da8c19ee983e30f2d48798db8d9f1b3da84c6407
 SHA256: 6f09354cb63c87c868d037fbebabfefda9368944e283d1e055a1a2c9bdfd6543
+
+Package: lux-cli
+Architecture: aarch64
+Installed-Size: 27280
+Maintainer: @termux
+Version: 0.55.3-1
+Homepage: https://lux.lumen-labs.org
+Depends: bzip2, gpgme, libgit2, libgpg-error, lua54, openssl, xz-utils
+Provides: lx
+Description: A package manager for Lua, similar to luarocks
+Filename: ./lux-cli_0.55.3-1_aarch64.deb
+Size: 8221960
+MD5sum: 84f87e86afdcdb224f03b88560f390fc
+SHA1: 2937b0808002ab1830d558ccf96769d149e2430e
+SHA256: f132ab89234a66b41eb7468fce2165638dff400b3763cb9b710f1d8858cbd2b9
+
+Package: matterircd
+Architecture: aarch64
+Installed-Size: 33404
+Maintainer: @termux
+Version: 0.35.0-1
+Homepage: https://github.com/42wim/matterircd
+Description: Connect to your mattermost or slack using your IRC-client of choice
+Filename: ./matterircd_0.35.0-1_aarch64.deb
+Size: 7679116
+MD5sum: d303bd9652e4ff8f6575af97a533ea34
+SHA1: 17a6d77b8945a7cfb958d9cb4d206c6dc02779de
+SHA256: 23142d60d2bdbf988f6285fa3cecf2df791fc5ac3ae0e9d7e4b35c3671d28308
+
+Package: mdcat
+Architecture: aarch64
+Installed-Size: 88316
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.20.2-1
+Homepage: https://github.com/BIRSAx2/mdcat
+Depends: libcurl
+Description: Fancy cat for Markdown: syntax highlighting, images, math, and Mermaid diagrams in your terminal
+Filename: ./mdcat_2.20.2-1_aarch64.deb
+Size: 26145760
+MD5sum: 77b4ead16a5da90df3b45089da93b644
+SHA1: bb47ba69343973ea924fa0b6e47264e47f669afc
+SHA256: a89db6e58b26fe625a5dbaae6e502aab350ff24c02c04cd79078b44499b8605f
+
+Package: mdds
+Architecture: all
+Installed-Size: 1320
+Maintainer: @termux
+Version: 4.0.0-1
+Homepage: https://gitlab.com/mdds/mdds
+Description: A collection of multi-dimensional data structures and indexing algorithms
+Filename: ./mdds_4.0.0-1_all.deb
+Size: 136240
+MD5sum: ecec57a5c30e644f2aba295c1dd78434
+SHA1: 5616ee7e2df2fd68137cdd60f2d11759e0cfc506
+SHA256: 7dfb4c7e93729489fb5faca522881801b93640e7d88ed7a8946c609184844a32
+
+Package: miller
+Architecture: aarch64
+Installed-Size: 18728
+Maintainer: @termux
+Version: 6.23.0-1
+Homepage: https://miller.readthedocs.io/
+Description: Like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and tabular JSON
+Filename: ./miller_6.23.0-1_aarch64.deb
+Size: 4278080
+MD5sum: f3de0d7cb00ea9398639861bc5f014d1
+SHA1: 66cf213032ad8d5e762fb0df0640532c1cf252a0
+SHA256: efc611b2a65c0583f7eedc4defe79111ffb734301a98783665526f8a0a29d4e4
 
 Package: openexr
 Architecture: aarch64
