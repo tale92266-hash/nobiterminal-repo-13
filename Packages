@@ -113,6 +113,34 @@ MD5sum: ee516c10197fdefcf365538864d2410a
 SHA1: d2282ae23d2cc31729963ba4963af9c7c29dcf51
 SHA256: 6f48d04f262a28f75824a5d4edb748f3f5bbf65312db1be2575726cd30e68774
 
+Package: cfengine-static
+Architecture: aarch64
+Installed-Size: 8200
+Maintainer: @termux
+Version: 1:3.29.0-3
+Homepage: https://cfengine.com/
+Depends: cfengine (= 1:3.29.0-3)
+Description: Static libraries for cfengine
+Filename: ./cfengine-static_1:3.29.0-3_aarch64.deb
+Size: 1515060
+MD5sum: a40320a319fdafd24cb14f0d807d2aa5
+SHA1: a57d13bf1584b0a8885db7022bcf9c3461caef9d
+SHA256: 0f7992694b414129d31828250e606557eb2f1645b944915741e7e1e7251928b2
+
+Package: cfengine
+Architecture: aarch64
+Installed-Size: 6192
+Maintainer: @termux
+Version: 1:3.29.0-3
+Homepage: https://cfengine.com/
+Depends: libandroid-glob, liblmdb, librsync, libxml2, libyaml, openssl, pcre2
+Description: CFEngine is a configuration management technology
+Filename: ./cfengine_1:3.29.0-3_aarch64.deb
+Size: 976708
+MD5sum: 66e925d7218faf16d74a0fe05fa61be3
+SHA1: 0716c38c385e909be38ef17a5d3b5ceeed2bf2c7
+SHA256: 1fa4297a99992c1c6aa838aeef6d2a0ab0970b3cf259d916e9b74bb7862e94da
+
 Package: chezmoi
 Architecture: aarch64
 Installed-Size: 43164
@@ -139,6 +167,20 @@ MD5sum: 39c2968ae0a66f6c6f26a6a2011618bf
 SHA1: 3f64b68ef3e650facd4cfa6f371c58b8414b25ca
 SHA256: de5207aa49feb427a618528a4b1d39e7b52a95ff3e5de1a27cb1712622999157
 
+Package: clpeak
+Architecture: aarch64
+Installed-Size: 1780
+Maintainer: @termux
+Version: 3.1.0-1
+Homepage: https://github.com/krrishnarraj/clpeak
+Depends: libc++, ocl-icd
+Description: A tool which profiles OpenCL devices to find their peak capacities
+Filename: ./clpeak_3.1.0-1_aarch64.deb
+Size: 511768
+MD5sum: 25856e633dbfb612f61aa80b27ede1ea
+SHA1: 24a324c3ea774cd0347e8324544af9657f7bc4fe
+SHA256: 607372bfa503927fbce2af34488a12d2e7b9c3205f34ebc637b86296e5c5c56c
+
 Package: croc
 Architecture: aarch64
 Installed-Size: 22640
@@ -151,6 +193,47 @@ Size: 5777812
 MD5sum: a88209737674ce5f5fa440b02f969d46
 SHA1: 05c08abca0ef6fd9c58145dddbf0d3884fb56eb4
 SHA256: 45ceb188eff28ca87c507685e3563a41808d3fff30933841a2798a086c28003e
+
+Package: ctags
+Architecture: aarch64
+Installed-Size: 3624
+Maintainer: @termux
+Version: 2:6.2.1-3
+Homepage: https://ctags.io/
+Depends: libiconv, libjansson, libxml2, libyaml
+Description: Universal ctags: Source code index builder
+Filename: ./ctags_2:6.2.1-3_aarch64.deb
+Size: 723648
+MD5sum: bbe46160e73a48bf68ab10edafc31691
+SHA1: b909e995e4b8d1fc4cdf80c241e96f1273651df9
+SHA256: b271bb22c1558d91aeb72f32918d0e93b3784d6a75a170865f2526ceed65926e
+
+Package: ctranslate2
+Architecture: aarch64
+Installed-Size: 4464
+Maintainer: @termux
+Version: 4.9.1-1
+Homepage: https://github.com/OpenNMT/CTranslate2
+Depends: libandroid-posix-semaphore, libopenblas, libc++, python
+Description: A fast inference engine for Transformer models
+Filename: ./ctranslate2_4.9.1-1_aarch64.deb
+Size: 821680
+MD5sum: 2c78d849c1c553081509f8ce6d6d8775
+SHA1: eec384f10923a32242549e879fb0c332ed4067d3
+SHA256: b771528a95927efda6c6545264fa104739a01672f892dffbab2a4564d35932a8
+
+Package: dnscontrol
+Architecture: aarch64
+Installed-Size: 159316
+Maintainer: Izumi Sena Sora <info@unordinary.eu.org>
+Version: 5.10.1-1
+Homepage: https://dnscontrol.org/
+Description: Infrastructure as code for DNS!
+Filename: ./dnscontrol_5.10.1-1_aarch64.deb
+Size: 21640028
+MD5sum: faaff1749818a1939d58316985b3a28f
+SHA1: 957afc0f9c98754513cdea550fa3ec2e81682e46
+SHA256: ab633ffc60f2765d054b215c4db05f257660c664fea4176f9846446ab2eff63e
 
 Package: docker-compose
 Architecture: aarch64
@@ -205,6 +288,36 @@ Size: 777312
 MD5sum: d090603cc9b702bf4af587fd16e8ec62
 SHA1: 21d40b8e9e882b8e58522130c508beaba8f3cc33
 SHA256: e8ac6cd586a859f1f38295c1d7613905e5b26b6604b65f81a8c37bf5b6102e9a
+
+Package: fetchmail
+Architecture: aarch64
+Installed-Size: 372
+Maintainer: @termux
+Version: 6.6.10-1
+Homepage: https://www.fetchmail.info/
+Depends: openssl
+Description: A remote-mail retrieval utility
+Filename: ./fetchmail_6.6.10-1_aarch64.deb
+Size: 157432
+MD5sum: 8b7e12874fafdcd8c54d264e0826a588
+SHA1: 4b40d4e0cc0d2ae26ce6fb0e426654faccc1a952
+SHA256: 12ded82a3f18db07f8719627670ea17a15f0bac6d6f57d37f1930d5f19a009c6
+
+Package: fetchmailconf
+Architecture: all
+Installed-Size: 156
+Maintainer: @termux
+Version: 6.6.10-1
+Homepage: https://www.fetchmail.info/
+Depends: python, python-tkinter, fetchmail (= 6.6.10-1)
+Conflicts: fetchmail (<< 6.4.33)
+Replaces: fetchmail (<< 6.4.33)
+Description: A GUI configurator for generating fetchmail configuration files
+Filename: ./fetchmailconf_6.6.10-1_all.deb
+Size: 25124
+MD5sum: 0bdea4968b54ce5977dd41311fba4bb5
+SHA1: 0209b6a609e2f380b93350f4141a9828905a33b9
+SHA256: 694c7012aaa8160f8812debd426ceadef4719c974fed41deb74b259277640f05
 
 Package: garage
 Architecture: aarch64
@@ -607,6 +720,20 @@ Size: 15101772
 MD5sum: 4f2712f35878c0a005bfd20cd623b6d1
 SHA1: 82fca538078d2152fb755b3f17118fb2cf89251d
 SHA256: b3a9a2c7293dc1623a8728f67eca901f330a5827db048ed04fb6d156e670cc7f
+
+Package: python-ctranslate2
+Architecture: aarch64
+Installed-Size: 1644
+Maintainer: @termux
+Version: 4.9.1-1
+Homepage: https://github.com/OpenNMT/CTranslate2
+Depends: python, python-numpy, python-pip, ctranslate2 (= 4.9.1-1)
+Description: Python bindings for CTranslate2
+Filename: ./python-ctranslate2_4.9.1-1_aarch64.deb
+Size: 278108
+MD5sum: ee81d8a3dd55acaf23be2f8fab2a3d9d
+SHA1: 387032814a7a8f24ba09602abd4f752fbe328797
+SHA256: 3e9d65b3a79c76b7bbf938bc205479e40cfa19a8927b6a395ec4e695a10426c9
 
 Package: python-grpcio
 Architecture: aarch64
