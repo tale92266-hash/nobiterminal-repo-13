@@ -1079,6 +1079,92 @@ MD5sum: f3de0d7cb00ea9398639861bc5f014d1
 SHA1: 66cf213032ad8d5e762fb0df0640532c1cf252a0
 SHA256: efc611b2a65c0583f7eedc4defe79111ffb734301a98783665526f8a0a29d4e4
 
+Package: mongosh
+Architecture: aarch64
+Installed-Size: 15720
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.14.3-1
+Homepage: https://github.com/mongodb-js/mongosh
+Depends: nodejs | nodejs-lts
+Description: The MongoDB Shell
+Filename: ./mongosh_2.14.3-1_aarch64.deb
+Size: 2931416
+MD5sum: 0bc14b5b6f38b286c22c1b453f91a502
+SHA1: 62d8c06dd72132ea6243556dfe936007a38ab047
+SHA256: 185256cd20779557967fa32ea6272d122fb4d30db8f95bc1fc00bf12cd0a7152
+
+Package: moor
+Architecture: aarch64
+Installed-Size: 22904
+Maintainer: @termux
+Version: 2.19.8-1
+Homepage: https://github.com/walles/moor
+Conflicts: moar
+Replaces: moar
+Description: A pager designed to just do the right thing without any configuration
+Filename: ./moor_2.19.8-1_aarch64.deb
+Size: 4477184
+MD5sum: b03e50a6baae3bd97b4fa679d1259b0b
+SHA1: 7945f788ae1dec60c112915d8bd105a6bb67a517
+SHA256: 45f59fd636f74af3dae6dc0c8df1496d7487259b58848f1f71d8f85078f36cdf
+
+Package: mp3cat-go
+Architecture: aarch64
+Installed-Size: 1952
+Maintainer: @termux
+Version: 4.3.0-1
+Homepage: https://www.dmulholl.com/dev/mp3cat.html
+Conflicts: mp3cat
+Description: A command line utility for joining MP3 files.
+Filename: ./mp3cat-go_4.3.0-1_aarch64.deb
+Size: 586504
+MD5sum: 005b12ee63998ed8296ba3f4374afd2b
+SHA1: 23c84e7bce91b06df199cc0a9fbbacd5b169bb3d
+SHA256: 9455f812263231d37d27dd2b3987b16785d46da503f4be5cc1603aa3b0759080
+
+Package: mpdscribble
+Architecture: aarch64
+Installed-Size: 296
+Maintainer: Henrik Grimler @Grimler91
+Version: 0.27-1
+Homepage: https://www.musicpd.org/clients/mpdscribble/
+Depends: fmt, libc++, libcurl, libgcrypt, mpd, libmpdclient
+Description: A Music Player Daemon (MPD) client which submits information about tracks being played to a scrobbler
+Filename: ./mpdscribble_0.27-1_aarch64.deb
+Size: 71924
+MD5sum: 73086ce46fb45cd0eb1913cd1b2bb432
+SHA1: 0a6e424e522a49ba38173ac032c7a82b5046775b
+SHA256: 5e039e3f41f27b171792009f859afe490de5a7eebdddd921c251e8256de00ee2
+
+Package: mycli
+Architecture: aarch64
+Installed-Size: 2784
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.32.1-1
+Homepage: https://mycli.net
+Depends: python, python-pip, python-cryptography, python-pycryptodomex
+Recommends: fzf
+Description: CLI for MySQL/MariaDB with auto-completion and syntax highlighting
+Filename: ./mycli_2.32.1-1_aarch64.deb
+Size: 330760
+MD5sum: 757511f604c530006f8e70d6f6f9a0a3
+SHA1: f9a61a18fb6b4bbf3df8f9baa1f8d9ac34d85d73
+SHA256: 9a80906cdd3c0295bd24cc347ae85155235554227e1e04f14b96bdb9267abfeb
+
+Package: nchat
+Architecture: aarch64
+Installed-Size: 52244
+Maintainer: @termux
+Version: 5.20.39-1
+Homepage: https://github.com/d99kris/nchat
+Depends: file, libandroid-execinfo, libandroid-glob, libandroid-wordexp, libpng, libsqlite, ncurses, openssl, zlib
+Description: TUI for Telegram and WhatsApp
+Filename: ./nchat_5.20.39-1_aarch64.deb
+Size: 11629452
+MD5sum: 7fc25deed9cd8299d68e7d0fc8f4b193
+SHA1: 742998651adda21dbbc0d86b632d6c13581fb198
+SHA256: ce058af5ae6b0ac12f9ffb586fbde31934cec775d82ed0a52f941667a1495c49
+
 Package: openexr
 Architecture: aarch64
 Installed-Size: 4924
