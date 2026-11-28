@@ -1475,3 +1475,86 @@ Size: 326628
 MD5sum: 005a895881ef02d07554f67f543ee3ab
 SHA1: e7bc0bdc3ccdea4c95436cb5176b831556634305
 SHA256: c691706e9eb427652a8bfaf894253f88397cc191371c3b364556117a8c2d5606
+
+Package: restic-server
+Architecture: aarch64
+Installed-Size: 10612
+Maintainer: @termux
+Version: 0.15.0-1
+Homepage: https://restic.net/
+Description: Restic's REST backend API server
+Filename: ./restic-server_0.15.0-1_aarch64.deb
+Size: 2873276
+MD5sum: eed7c14646a6ae59d3bf8f339f5a9c8f
+SHA1: 6bd0968bb801743374771f96fcede80c78bdc550
+SHA256: 24e2846dc9b8696b9cd097a191a8278414399ca852a055875411d3d39894e5aa
+
+Package: rolldown
+Architecture: aarch64
+Installed-Size: 174328
+Maintainer: @termux
+Version: 1.3.4-1
+Homepage: https://rolldown.rs/
+Depends: nodejs | nodejs-lts, yuku
+Description: Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API
+Filename: ./rolldown_1.3.4-1_aarch64.deb
+Size: 25972692
+MD5sum: 46d41f0a28e5bdb68e2b15d589af3a0a
+SHA1: 341263fea020def4cef7b99d2b429740fea453c8
+SHA256: 81fe051494d0bad043330dd12f0cb9b5e9d2a39d98fc84e008ebdf9754731155
+
+Package: rtorrent
+Architecture: aarch64
+Installed-Size: 2208
+Maintainer: @termux
+Version: 0.16.29-1
+Homepage: https://rakshasa.github.io/rtorrent/
+Depends: libandroid-spawn, libc++, libcurl, libtorrent, libxmlrpc, ncurses
+Description: Ncurses BitTorrent client based on libTorrent
+Filename: ./rtorrent_0.16.29-1_aarch64.deb
+Size: 451392
+MD5sum: 8147e95f338eda9bf41e851d2e0cddb3
+SHA1: ffa1ed1a7e1e12f76bb68570a19301cbcb093a94
+SHA256: 61c0c70444e73dc7e44e93c98fc3b586a49068f9a86274cac2bcb0293425735a
+
+Package: rust-analyzer
+Architecture: aarch64
+Installed-Size: 35724
+Maintainer: @termux
+Version: 20261123-1
+Homepage: https://rust-analyzer.github.io/
+Depends: rust-src
+Description: A Rust compiler front-end for IDEs
+Filename: ./rust-analyzer_20261123-1_aarch64.deb
+Size: 8178408
+MD5sum: 121f34afed89abc3fb626ae4ad73dd79
+SHA1: 9a1272935d6224e643a6cc2c78b6bbae2045642b
+SHA256: b91892f386c81f7800a85dcb2b5d37637a2d408ae935eb6d26a9a3bb264f1ce3
+
+Package: sccache
+Architecture: aarch64
+Installed-Size: 17020
+Maintainer: @termux
+Version: 0.20.1-1
+Homepage: https://github.com/mozilla/sccache
+Depends: openssl
+Description: sccache is ccache with cloud storage
+Filename: ./sccache_0.20.1-1_aarch64.deb
+Size: 5550016
+MD5sum: 3a98c042bcc63ac31d78b6448e9fc370
+SHA1: 45719094822495aaf0ffda1703593f7f7941aaae
+SHA256: f1dd2151045c091675a0c5bc6c28a34789d72d085488dc69cb96397c28a46532
+
+Package: screen
+Architecture: aarch64
+Installed-Size: 1064
+Maintainer: @termux
+Version: 5.0.3-1
+Homepage: https://www.gnu.org/software/screen/
+Depends: libandroid-support, ncurses, termux-auth
+Description: Terminal multiplexer with VT100/ANSI terminal emulation
+Filename: ./screen_5.0.3-1_aarch64.deb
+Size: 456860
+MD5sum: 5fdb7be6f3661a5cb09777a0ac59beea
+SHA1: 697325460922f482cb735738967d9fc640f68fe2
+SHA256: 6e6c6696b86b253dbe4a7b1b973cfb6298f06953110b6a53e6fee1e4114169c2
