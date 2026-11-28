@@ -1165,6 +1165,60 @@ MD5sum: 7fc25deed9cd8299d68e7d0fc8f4b193
 SHA1: 742998651adda21dbbc0d86b632d6c13581fb198
 SHA256: ce058af5ae6b0ac12f9ffb586fbde31934cec775d82ed0a52f941667a1495c49
 
+Package: ngircd
+Architecture: aarch64
+Installed-Size: 720
+Maintainer: @termux
+Version: 29-1
+Homepage: https://ngircd.barton.de/
+Depends: zlib, openssl
+Description: Free, portable and lightweight Internet Relay Chat server
+Filename: ./ngircd_29-1_aarch64.deb
+Size: 184104
+MD5sum: f0bf7d9e857715a3fc730787e51cf70b
+SHA1: 0adce19de271e803e5d42b65d110d3ba9af272e2
+SHA256: 910e09cfb0fd4cac86c9cce2b620d656beb984d898f70872e06f5c9d9133b872
+
+Package: oci-cli
+Architecture: aarch64
+Installed-Size: 68904
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 3.97.1-1
+Homepage: https://github.com/oracle/oci-cli
+Depends: python, python-pip, python-cryptography, python-crc32c
+Description: Command line interface for Oracle Cloud Infrastructure
+Filename: ./oci-cli_3.97.1-1_aarch64.deb
+Size: 2114508
+MD5sum: 4c6a0bebf56348cd9896181ce4c89402
+SHA1: a2bfb6e6856adadbd768f0c93f079e42b3bf4640
+SHA256: c1ec999e91345accabcafebeafc3f360d0ff1fd498469cd30647e5af25d246f4
+
+Package: oh-my-posh
+Architecture: aarch64
+Installed-Size: 15176
+Maintainer: @termux
+Version: 33.4.1-1
+Homepage: https://ohmyposh.dev
+Description: A prompt theme engine for any shell.
+Filename: ./oh-my-posh_33.4.1-1_aarch64.deb
+Size: 3851272
+MD5sum: 15887ad1833f13efed738c7316c922e6
+SHA1: e1b7201bbfee89d975df78922e665bf03cd0d33f
+SHA256: bbb549281bfd983f67d18b363eaa7597ce9d4181772e2f6031b19883c8a3d134
+
+Package: onefetch
+Architecture: aarch64
+Installed-Size: 10108
+Maintainer: @termux
+Version: 3.3.0-1
+Homepage: https://onefetch.dev/
+Description: A command-line Git information tool written in Rust
+Filename: ./onefetch_3.3.0-1_aarch64.deb
+Size: 4224400
+MD5sum: 9438f11569d154210b0833dd67e6323c
+SHA1: 0db6675adbe5faeb30eb020e21be4633e7d91f10
+SHA256: b0c5b28f7b075374229d59f59dc6c525c2de0d7437afdb89fd91ecc5684d2b2b
+
 Package: openexr
 Architecture: aarch64
 Installed-Size: 4924
@@ -1180,6 +1234,60 @@ Size: 901516
 MD5sum: f7f926d3f903452d64ab1b72430ec372
 SHA1: 8bc55a70076d03d6cce0974a85cd7666c6d4683b
 SHA256: 82f4fdb57cc83a07b4a9760a82f54f232d9d791cbf9abfe0d3c4f6ff751382dd
+
+Package: oxfmt
+Architecture: aarch64
+Installed-Size: 7228
+Maintainer: @termux
+Version: 1.95.0-1
+Homepage: https://oxc.rs/
+Description: Oxc JavaScript formatter
+Filename: ./oxfmt_1.95.0-1_aarch64.deb
+Size: 2139736
+MD5sum: 50d561df86bb73651fd7277839b69253
+SHA1: 66825ff7376ab78c2df0ab28ede931272f7493d9
+SHA256: 191bb3de53fc388539c98fe3dcd376bef98819c029252ab52ccba4a494124d2a
+
+Package: oxlint
+Architecture: aarch64
+Installed-Size: 14736
+Maintainer: @termux
+Version: 1.95.0-1
+Homepage: https://oxc.rs/
+Description: Oxc JavaScript linter
+Filename: ./oxlint_1.95.0-1_aarch64.deb
+Size: 4218440
+MD5sum: 9b9f734c65692c09482b6374edb8caa9
+SHA1: 572a7514b55e9ed069d54bf849243a866bb95cee
+SHA256: f1cb4c03e3209ba91834bcd5e8a89d48f6b83c08b1ab38f51e0ec3085286fdbf
+
+Package: par2-static
+Architecture: aarch64
+Installed-Size: 2052
+Maintainer: Oliver Schmidhauser @Neo-Oli
+Version: 2.0.0-1
+Homepage: https://github.com/Parchive/par2cmdline
+Depends: par2 (= 2.0.0-1)
+Description: Static libraries for par2
+Filename: ./par2-static_2.0.0-1_aarch64.deb
+Size: 306588
+MD5sum: aed4f3e9c5f5964fb878343f0f1fd4fb
+SHA1: 54dd993af5f64d4173c8af495b6921211724693e
+SHA256: 0857fa1b2dc2f973eec89d33e67334863dadc10c754955b0c81b9450360829a1
+
+Package: par2
+Architecture: aarch64
+Installed-Size: 836
+Maintainer: Oliver Schmidhauser @Neo-Oli
+Version: 2.0.0-1
+Homepage: https://github.com/Parchive/par2cmdline
+Depends: libc++
+Description: par2cmdline is a PAR 2.0 compatible file verification and repair tool
+Filename: ./par2_2.0.0-1_aarch64.deb
+Size: 242680
+MD5sum: 1c9fa4832821ebd2a96cc2009b1c4749
+SHA1: 95c3529492b65236320dfd2d19e8b073fd8eded2
+SHA256: 5a16b05e3b4a6ecbadbd4ce9c706340d5f3e46cd38570c3750451917b9d2d5d7
 
 Package: pnpm
 Architecture: aarch64
