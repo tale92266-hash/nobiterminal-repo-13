@@ -597,6 +597,19 @@ MD5sum: 41862f7bcc1e4bb824557e0fc33fa682
 SHA1: a6e43416d29abfa554fe1c94b7a6c8568f6873f9
 SHA256: d530c75e8cd69ad8228db1a350a2c712caaca146f514cbbd0104a76a3402d8fb
 
+Package: jfrog-cli
+Architecture: aarch64
+Installed-Size: 66532
+Maintainer: @termux
+Version: 2.134.0-1
+Homepage: https://jfrog.com/getcli
+Description: A CLI for JFrog products
+Filename: ./jfrog-cli_2.134.0-1_aarch64.deb
+Size: 19814496
+MD5sum: 853613f15b1e922194e4cfac9c7ad0c8
+SHA1: 25a09d1d145a7b84682aa818cfa12e0ea9bfcd7d
+SHA256: b4a4871a3fbeba1c5471ad9769f7aec2f7707e1a1b915442a6057ac2c9ec47ea
+
 Package: kubecolor
 Architecture: aarch64
 Installed-Size: 7064
@@ -831,6 +844,20 @@ MD5sum: c3590eb93c2cc6744b5f05d378c1c1b2
 SHA1: d476082d6bfff8590660b4bfca42575ce67ef1bc
 SHA256: 38a79d88415c394c1cdb27cbf7db5af8e2e9c04e260249d7b549f0cce8613384
 
+Package: librime
+Architecture: aarch64
+Installed-Size: 3656
+Maintainer: @termux
+Version: 1.18.0-1
+Homepage: https://rime.im/
+Depends: boost, leveldb, libc++, libopencc, libyaml-cpp, marisa
+Description: A modular, extensible input method engine in cross-platform C++ code
+Filename: ./librime_1.18.0-1_aarch64.deb
+Size: 817104
+MD5sum: 25a8e3ca87809f3faba22a6ef7445cef
+SHA1: 6b44fc7fb78ca6c495ef3ff7941ee5a4b5430fa8
+SHA256: 639830cadc4affabb615690742a3ec374c2d5b1d908663cf8f42a012696556bf
+
 Package: libsimdutf
 Architecture: aarch64
 Installed-Size: 1220
@@ -858,6 +885,34 @@ MD5sum: 99a8cb92df1200870646991cc79faed1
 SHA1: dc935bc1475750c74563adf9c77a7d3a2965c85f
 SHA256: 814ff406d09d1448bac516f8eea8f9490c6ab6e4d97407689c7cf0f0e6080433
 
+Package: libtorrent-static
+Architecture: aarch64
+Installed-Size: 55668
+Maintainer: Krishna Kanhaiya @kcubeterm
+Version: 0.16.29-1
+Homepage: https://github.com/rakshasa/rtorrent/wiki
+Depends: libtorrent (= 0.16.29-1)
+Description: Static libraries for libtorrent
+Filename: ./libtorrent-static_0.16.29-1_aarch64.deb
+Size: 6487020
+MD5sum: 225f1852563df7080673d2153ea9b843
+SHA1: 55f5944f173d53d67b68229e9178b400c90f0160
+SHA256: 038ac7a4645f524abbc79842306b629db4882baf359df94a6a42e5ef62e79f3c
+
+Package: libtorrent
+Architecture: aarch64
+Installed-Size: 2252
+Maintainer: Krishna Kanhaiya @kcubeterm
+Version: 0.16.29-1
+Homepage: https://github.com/rakshasa/rtorrent/wiki
+Depends: libandroid-spawn, libc++, libcurl, openssl, resolv-conf, zlib
+Description: Libtorrent BitTorrent library
+Filename: ./libtorrent_0.16.29-1_aarch64.deb
+Size: 491244
+MD5sum: 56cb0e3b49677633f4280c0334a65751
+SHA1: 02ff87a40793715cf7bc2e5c51d27c7654b95bd1
+SHA256: 471b34e9545570088639f5d92e778fd8913c58cb2a92d96fd70cf61ad4592d23
+
 Package: libvips
 Architecture: aarch64
 Installed-Size: 3464
@@ -872,6 +927,20 @@ MD5sum: 96ffcd251b9f404dd4fc212da613c55d
 SHA1: c79003783bf6962b401e97d1a12c81d70a19f01d
 SHA256: dcf4ebd53ec948bc76064425d8b69f4d98860d4884e00b91f1c1d87995c2e01e
 
+Package: libxlsxwriter
+Architecture: aarch64
+Installed-Size: 1084
+Maintainer: @termux
+Version: 1.2.5-1
+Homepage: https://libxlsxwriter.github.io/
+Depends: libminizip
+Description: A C library for creating Excel XLSX files
+Filename: ./libxlsxwriter_1.2.5-1_aarch64.deb
+Size: 202452
+MD5sum: a4fcdd29d64b2461e35c9bdec339b3fe
+SHA1: 9da46346300250455ce44f9852f71a258876ea5d
+SHA256: 52a77648f0e89b3deafd48d1daa71cefb1b19d4d7ef5023fb0f62b09703f864e
+
 Package: libzxing-cpp
 Architecture: aarch64
 Installed-Size: 2340
@@ -885,6 +954,48 @@ Size: 813364
 MD5sum: 31d3ad7dbfcafd3f8788d91d4765270a
 SHA1: b191252dfc57474888c7ae7e60c8ff79229df01b
 SHA256: 04235176ebd2ad268584656b4d64f88eeb218219d5b7fa0f3b25be75bf5c4687
+
+Package: luajit-static
+Architecture: aarch64
+Installed-Size: 696
+Maintainer: @termux
+Version: 1:2.1.1795687819+g3bfb8fa-1
+Homepage: https://luajit.org/
+Depends: luajit (= 1:2.1.1795687819+g3bfb8fa-1)
+Description: Static libraries for luajit
+Filename: ./luajit-static_1:2.1.1795687819+g3bfb8fa-1_aarch64.deb
+Size: 226248
+MD5sum: da9a8e44436a5b4e6f575c9444de7403
+SHA1: 8fc0542ff8ce858345726cfba390ad50550413c6
+SHA256: c98ce11b365d043b32b87387d73a678f6baf30c39f2aba339ea09370e53889aa
+
+Package: luajit
+Architecture: aarch64
+Installed-Size: 1356
+Maintainer: @termux
+Version: 1:2.1.1795687819+g3bfb8fa-1
+Homepage: https://luajit.org/
+Breaks: libluajit-dev, libluajit
+Replaces: libluajit-dev, libluajit
+Description: Just-In-Time Compiler for Lua
+Filename: ./luajit_1:2.1.1795687819+g3bfb8fa-1_aarch64.deb
+Size: 294736
+MD5sum: 21c8ba9adb9b12c76e9af9b72a69f06f
+SHA1: a5dd3058042fc2d9e40c0c2b0f0d3c982f848f62
+SHA256: d0455cb5b44260760c6a489d2bd307db95193e1282dcecdb2b384d8619d79412
+
+Package: luau
+Architecture: aarch64
+Installed-Size: 14568
+Maintainer: @CosmyBeyondStars
+Version: 0.748-1
+Homepage: https://github.com/luau-lang/luau
+Description: A small, fast, and embeddable programming language based on Lua with a gradual type system.
+Filename: ./luau_0.748-1_aarch64.deb
+Size: 2416460
+MD5sum: f01dda5a5432ff04a3b878affaf7b139
+SHA1: da8c19ee983e30f2d48798db8d9f1b3da84c6407
+SHA256: 6f09354cb63c87c868d037fbebabfefda9368944e283d1e055a1a2c9bdfd6543
 
 Package: openexr
 Architecture: aarch64
