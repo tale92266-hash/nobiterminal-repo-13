@@ -2,7 +2,7 @@ Origin: NobiTerminal
 Label: NobiTerminal
 Suite: stable
 Codename: stable
-Date: Sat, 28 Nov 2026 16:13:16 GMT
+Date: Sat, 28 Nov 2026 16:16:30 GMT
 Architectures: aarch64 all
 Components: main
 Description: NobiTerminal custom-built packages for the com.nobiterminal prefix
