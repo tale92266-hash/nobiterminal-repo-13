@@ -1558,3 +1558,71 @@ Size: 456860
 MD5sum: 5fdb7be6f3661a5cb09777a0ac59beea
 SHA1: 697325460922f482cb735738967d9fc640f68fe2
 SHA256: 6e6c6696b86b253dbe4a7b1b973cfb6298f06953110b6a53e6fee1e4114169c2
+
+Package: simdjson
+Architecture: aarch64
+Installed-Size: 10928
+Maintainer: @termux
+Version: 5.3.0-1
+Homepage: https://simdjson.org/
+Depends: libc++
+Description: A C++ library to see how fast we can parse JSON with complete validation
+Filename: ./simdjson_5.3.0-1_aarch64.deb
+Size: 422304
+MD5sum: 91ffb3230603fb00dbee0f49ad262ca0
+SHA1: b5ed0cd7f69598f0e8c60c380c4c98b145b930da
+SHA256: fed259748ab245d8c798de4fa37059706bf49f7f880e116b1a63fb90453b993c
+
+Package: storj-uplink
+Architecture: aarch64
+Installed-Size: 18208
+Maintainer: @termux
+Version: 1.167.1-1
+Homepage: https://github.com/storj/storj
+Description: Storj DCS Uplink CLI
+Filename: ./storj-uplink_1.167.1-1_aarch64.deb
+Size: 4498560
+MD5sum: 1d0e55460a789e94c4103407f3fd8c5b
+SHA1: b46bcf5996e6d8c001b3bbe0380366d96f32dafc
+SHA256: d02f403867bafe2e907620dccfce6ee9b9b4d7eea71819658a11df8ad36c3f22
+
+Package: taskwarrior
+Architecture: aarch64
+Installed-Size: 19192
+Maintainer: @termux
+Version: 3.6.0-1
+Homepage: https://taskwarrior.org
+Depends: libandroid-glob, libc++, libgnutls, libuuid
+Description: Utility for managing your TODO list
+Filename: ./taskwarrior_3.6.0-1_aarch64.deb
+Size: 5144816
+MD5sum: e3ba555e2c121128f2ad1dc9dd9d7b96
+SHA1: 346128352a97352d2447c56e7d622fa3bf3e527c
+SHA256: 5c1a91d933035f5b044ad4e0a1d411ef542cd7996644704bdbf971d619c33446
+
+Package: tuicr
+Architecture: aarch64
+Installed-Size: 11192
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.30.0-1
+Homepage: https://github.com/agavra/tuicr
+Depends: libgit2, libssh2, openssl, zlib
+Description: A code review TUI with vim keybindings, exports to GitHub, GitLab, Gitea, Bitbucket, or clipboard
+Filename: ./tuicr_0.30.0-1_aarch64.deb
+Size: 4318400
+MD5sum: 2b34de2ec2a44be208058b610ed1d8aa
+SHA1: 25f5b760edb0866589e312071b4aae392cd0d357
+SHA256: 9ced3d0b8a23d9a92cd80fca0b176247833f8c042e140f55179371cb736afe8f
+
+Package: turbo
+Architecture: aarch64
+Installed-Size: 56824
+Maintainer: @xingguangcuican6666
+Version: 2.11.13-1
+Homepage: https://turborepo.dev/
+Description: High-performance build system for JS/TS
+Filename: ./turbo_2.11.13-1_aarch64.deb
+Size: 16356224
+MD5sum: 8649679fc56bf76497169d84386da825
+SHA1: d446cd3ccf10b083c5171135cf0b498ac31c9264
+SHA256: 81a0adae8a69743f307618db71734d121340340fefe8f965232876d2ceb89ef7
