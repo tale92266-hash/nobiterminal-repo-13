@@ -13,6 +13,20 @@ MD5sum: 235a5860135f0e5daa4864000c5b3555
 SHA1: 3fed63597970720b8809ad77625ead53cf42afa7
 SHA256: 6bc31c143765979a646d56dcc87d06aae007fff07b23500cff5b8c81962ade93
 
+Package: ada
+Architecture: aarch64
+Installed-Size: 1624
+Maintainer: @termux
+Version: 4.1.1-1
+Homepage: https://github.com/ada-url/ada
+Depends: libc++
+Description: WHATWG-compliant and fast URL parser written in modern C++
+Filename: ./ada_4.1.1-1_aarch64.deb
+Size: 325064
+MD5sum: 5041e626f7e22dfa3e38126f09c52c49
+SHA1: 883fa4cdd466526f683bc95496f44b557ade0171
+SHA256: fb831eda8835344e2a1975111a62734c52435eaa1549b2b104eb6be7a6d8dcb3
+
 Package: algernon
 Architecture: aarch64
 Installed-Size: 54960
