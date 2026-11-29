@@ -1644,6 +1644,20 @@ MD5sum: 5fdb7be6f3661a5cb09777a0ac59beea
 SHA1: 697325460922f482cb735738967d9fc640f68fe2
 SHA256: 6e6c6696b86b253dbe4a7b1b973cfb6298f06953110b6a53e6fee1e4114169c2
 
+Package: sideloader
+Architecture: aarch64
+Installed-Size: 5112
+Maintainer: @termux
+Version: 1.0~pre4.2026.9.18-2
+Homepage: https://github.com/Dadoum/Sideloader
+Depends: usbmuxd, libplist, libimobiledevice
+Description: Open-source cross-platform iOS app sideloader. Alternative to Sideloadly, AltServer, SideServer, Cydia Impactor, iOS App Signer…
+Filename: ./sideloader_1.0~pre4.2026.9.18-2_aarch64.deb
+Size: 1203468
+MD5sum: 7539e008343ea01c0aacc03832d1ee37
+SHA1: 8975bb2f2eafdc9b0bad9723dd4feac87abd13ab
+SHA256: f1c9e1936a7cb0531be5ea0f4684a9bda4b4311c7466a14823f8503663764fed
+
 Package: simdjson
 Architecture: aarch64
 Installed-Size: 10928
