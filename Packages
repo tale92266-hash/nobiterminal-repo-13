@@ -40,6 +40,20 @@ MD5sum: f7e5e71d8c31b6c1dffc7ad174409eb7
 SHA1: dba9f5f4100b5e996ef65ac3bcc4de5cdd6c3cb9
 SHA256: af6255e0598c795ced89f705ee5d6803f7bd706de4c16fca49b1ce6e33decaed
 
+Package: arpack-ng
+Architecture: aarch64
+Installed-Size: 484
+Maintainer: @termux
+Version: 2:3.9.1-1
+Homepage: https://github.com/opencollab/arpack-ng
+Depends: libopenblas
+Description: Collection of Fortran77 subroutines designed to solve large scale eigenvalue problems.
+Filename: ./arpack-ng_2:3.9.1-1_aarch64.deb
+Size: 119684
+MD5sum: ef87fc05c0f23a1b89ba59c3d5a5e5b9
+SHA1: 86183b21e18ea35d4d09a509a989f540feb59c7e
+SHA256: 7265a95942afe8803d44047b1f3159c4bcdfff736e2c2e7bb92f28682d4e4cab
+
 Package: astyle
 Architecture: aarch64
 Installed-Size: 1064
