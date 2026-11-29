@@ -727,6 +727,20 @@ MD5sum: 53309f491522746f5b4a16e975eee781
 SHA1: 731b5a3cabc7a792139153c11ca5e0c2c8e4e5a6
 SHA256: 68788cf6128094123ac4f3d4a069de25707c32941b8c61cd2db2b1abcbbddf8f
 
+Package: ldc
+Architecture: aarch64
+Installed-Size: 134344
+Maintainer: @termux
+Version: 1.30.0-4
+Homepage: https://github.com/ldc-developers/ldc
+Depends: binutils, clang, libc++, libcurl, zlib
+Description: D programming language compiler, built with LLVM
+Filename: ./ldc_1.30.0-4_aarch64.deb
+Size: 23639888
+MD5sum: 791f2bb05d4f4dc1a25accd19b21a181
+SHA1: 8573b11c85e7197587712276727ed3c5b1add782
+SHA256: efdada2fbb083b6fff3199611727efc7ec65a097a21f7804212fb8ace43500a4
+
 Package: lego
 Architecture: aarch64
 Installed-Size: 71268
