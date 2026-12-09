@@ -2592,6 +2592,19 @@ MD5sum: 1d0e55460a789e94c4103407f3fd8c5b
 SHA1: b46bcf5996e6d8c001b3bbe0380366d96f32dafc
 SHA256: d02f403867bafe2e907620dccfce6ee9b9b4d7eea71819658a11df8ad36c3f22
 
+Package: syncthing
+Architecture: aarch64
+Installed-Size: 36220
+Maintainer: @termux
+Version: 2.2.0-1
+Homepage: https://syncthing.net/
+Description: Decentralized file synchronization
+Filename: ./syncthing_2.2.0-1_aarch64.deb
+Size: 10239560
+MD5sum: 1e9b133cea754dc6465a57665e05f300
+SHA1: dca8293af7e2e2d72dfa896bff12b8ec00b63ffc
+SHA256: 2d1fbeec6690d1bb77330f522146d80634f26bf40d95caa00334947badd02534
+
 Package: taskwarrior
 Architecture: aarch64
 Installed-Size: 19192
