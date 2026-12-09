@@ -2275,6 +2275,20 @@ MD5sum: ab7bb0f0fe9b44e2a113ddff9877a756
 SHA1: 6e56ea71198eb339235a69f07d633c55297075d3
 SHA256: eda15fe52984bffab6eba9b45b18130c064bd058bf4e4e6cd7f136d6940a10ba
 
+Package: rsgain
+Architecture: aarch64
+Installed-Size: 352
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 3.8-2
+Homepage: https://github.com/complexlogic/rsgain
+Depends: taglib, libc++, libinih, libebur128, ffmpeg
+Description: A simple audio normalizazion utility
+Filename: ./rsgain_3.8-2_aarch64.deb
+Size: 95516
+MD5sum: 87439b43fbf101dabc855d5899a604da
+SHA1: 480b1f3daa04faa3536765b603a61b8dd7e57268
+SHA256: 7378dbca9f444a57e051e2051f57d67565772a9af0ca831e89b549d03eb9c9bf
+
 Package: rtorrent
 Architecture: aarch64
 Installed-Size: 2208
