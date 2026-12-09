@@ -1620,6 +1620,19 @@ MD5sum: 46d41f0a28e5bdb68e2b15d589af3a0a
 SHA1: 341263fea020def4cef7b99d2b429740fea453c8
 SHA256: 81fe051494d0bad043330dd12f0cb9b5e9d2a39d98fc84e008ebdf9754731155
 
+Package: rp-pppoe
+Architecture: aarch64
+Installed-Size: 284
+Maintainer: @termux
+Version: 4.0-2
+Homepage: https://dianne.skoll.ca/projects/rp-pppoe/
+Description: A PPP-over-Ethernet redirector for pppd
+Filename: ./rp-pppoe_4.0-2_aarch64.deb
+Size: 67408
+MD5sum: 380af1f20dfbf0261c1220dde724fe27
+SHA1: 290ca89f81dcb29c9abb3454e65042a8f3b7ebf1
+SHA256: a0b672dfc00e515c0921f41932d7e5c292eff984a2ea61e0d7689bb6c6742f62
+
 Package: rtorrent
 Architecture: aarch64
 Installed-Size: 2208
@@ -1676,6 +1689,33 @@ MD5sum: 5fdb7be6f3661a5cb09777a0ac59beea
 SHA1: 697325460922f482cb735738967d9fc640f68fe2
 SHA256: 6e6c6696b86b253dbe4a7b1b973cfb6298f06953110b6a53e6fee1e4114169c2
 
+Package: seccure
+Architecture: aarch64
+Installed-Size: 108
+Maintainer: @termux
+Version: 0.5-9
+Homepage: http://point-at-infinity.org/seccure/
+Depends: libgcrypt
+Description: SECCURE Elliptic Curve Crypto Utility for Reliable Encryption
+Filename: ./seccure_0.5-9_aarch64.deb
+Size: 23056
+MD5sum: 3abf1b37aa3392f0fffb592ea2c506a6
+SHA1: 23b69dd33b054633f8df32bbf5da7033e8b37ac8
+SHA256: 1632d400f24d16ff34cba3e2daf134103c6f564cc7ad49874bcf1befacb3e580
+
+Package: shellharden
+Architecture: aarch64
+Installed-Size: 412
+Maintainer: @termux
+Version: 4.3.2-1
+Homepage: https://github.com/anordal/shellharden
+Description: The corrective bash syntax highlighter
+Filename: ./shellharden_4.3.2-1_aarch64.deb
+Size: 147956
+MD5sum: de1833e9264c0209d302b39455140e82
+SHA1: 26fe45520defd53ba00e170181a3b328e54277cd
+SHA256: 15e46dff8833bff36688243135ac8e0bc921dbaaa067ff11bacc8b21e806e11e
+
 Package: sideloader
 Architecture: aarch64
 Installed-Size: 5112
@@ -1730,6 +1770,48 @@ Size: 5144816
 MD5sum: e3ba555e2c121128f2ad1dc9dd9d7b96
 SHA1: 346128352a97352d2447c56e7d622fa3bf3e527c
 SHA256: 5c1a91d933035f5b044ad4e0a1d411ef542cd7996644704bdbf971d619c33446
+
+Package: timewarrior-static
+Architecture: aarch64
+Installed-Size: 1568
+Maintainer: @termux
+Version: 1.10.0-1
+Homepage: https://timewarrior.net/
+Depends: timewarrior (= 1.10.0-1)
+Description: Static libraries for timewarrior
+Filename: ./timewarrior-static_1.10.0-1_aarch64.deb
+Size: 220384
+MD5sum: a13fccc95e41e1f385bfe99193cd7cc5
+SHA1: 086267f44ae36d2d222beafc702709deff28b6c5
+SHA256: 586b65b963f7debc9841080a58552e4a217b77739ab9be9754e8e091ad661606
+
+Package: timewarrior
+Architecture: aarch64
+Installed-Size: 1144
+Maintainer: @termux
+Version: 1.10.0-1
+Homepage: https://timewarrior.net/
+Depends: libandroid-glob, libc++
+Description: Command-line time tracker
+Filename: ./timewarrior_1.10.0-1_aarch64.deb
+Size: 288088
+MD5sum: f44de579c9d0112d1e6a32d606314212
+SHA1: 5cb0cdb08768c2df966f41d981e63f93f70ca7e4
+SHA256: 4f5c23b2e3ca595c7dcde85d78cdae563a829c4481c9f6ecf5644e1c403ca2e4
+
+Package: tinyfugue
+Architecture: aarch64
+Installed-Size: 1244
+Maintainer: @termux
+Version: 5.0b8-5
+Homepage: https://tinyfugue.sourceforge.net/
+Depends: ncurses, openssl, pcre, zlib
+Description: Flexible, screen-oriented MUD client, for use with any type of MUD
+Filename: ./tinyfugue_5.0b8-5_aarch64.deb
+Size: 301184
+MD5sum: 25741ac6550ae97951a142b5a67883eb
+SHA1: be8c57be4d94ee278a7c1581d889ea8edda5e408
+SHA256: e287e1db4f8fb5adc85bf31cec607a5f1433397de4205c866cfd4285f8ef3116
 
 Package: tuicr
 Architecture: aarch64
@@ -1895,6 +1977,20 @@ Size: 2466460
 MD5sum: a1296777b3654319f9f83e22b3112650
 SHA1: 78f427f997e24e9e72bbfb9367425425974a85d7
 SHA256: ed7746b23e5f500ad6eb59149716273784d383b33299eae28bd5a1a1a452c984
+
+Package: zipios
+Architecture: aarch64
+Installed-Size: 516
+Maintainer: @termux
+Version: 2.3.4-1
+Homepage: https://zipios.sourceforge.io/
+Depends: libc++, zlib
+Description: A small C++ library for reading and writing zip files
+Filename: ./zipios_2.3.4-1_aarch64.deb
+Size: 82760
+MD5sum: ee725b0f6a3e1dbff93fa1dbc8efe413
+SHA1: e0ef83d43ed2a6685bed5fea21c156fabb2f92ff
+SHA256: 3e97334973a0cd73de2c304296653c1618b7517c5f04b58f96d4a8b4f9bcc8a4
 
 Package: zrok2
 Architecture: aarch64
