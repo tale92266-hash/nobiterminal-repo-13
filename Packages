@@ -1703,6 +1703,20 @@ MD5sum: 3abf1b37aa3392f0fffb592ea2c506a6
 SHA1: 23b69dd33b054633f8df32bbf5da7033e8b37ac8
 SHA256: 1632d400f24d16ff34cba3e2daf134103c6f564cc7ad49874bcf1befacb3e580
 
+Package: sendme
+Architecture: aarch64
+Installed-Size: 10768
+Maintainer: @termux
+Version: 0.37.2-1
+Homepage: https://github.com/n0-computer/sendme
+Depends: resolv-conf
+Description: A tool to send files and directories, based on iroh
+Filename: ./sendme_0.37.2-1_aarch64.deb
+Size: 3512484
+MD5sum: 9b408ff936e87465d49a9622188e0165
+SHA1: e4e2182fb884cd2111d36f04b0379b155d0843da
+SHA256: 5336c9e47ed651818f4fa0f09110064a6453419915b650a8b2584fd1814cbb79
+
 Package: sendxmpp
 Architecture: all
 Installed-Size: 60
@@ -1716,6 +1730,32 @@ Size: 7592
 MD5sum: 57463f9532e077824693d26d0457328b
 SHA1: 64c3f38a867eea1837dec6fff4d26aa25cdb3948
 SHA256: e9d7d235ce8b1ded8109ee4450acc7f0076c53bf7534bae0236b606f3918e5a5
+
+Package: senpai
+Architecture: aarch64
+Installed-Size: 9936
+Maintainer: @termux
+Version: 1:0.5.0-2
+Homepage: https://git.sr.ht/~delthas/senpai
+Description: An IRC client that works best with bouncers
+Filename: ./senpai_1:0.5.0-2_aarch64.deb
+Size: 2739064
+MD5sum: 81c7d5660181b0efa81a5c6f9062dffc
+SHA1: ae845c808d594a7780d3e99ae242127288d4d615
+SHA256: e62ef8bb106b03cf378a63360715a041a10482005e5b04bca07e135425e89c22
+
+Package: shell2http
+Architecture: aarch64
+Installed-Size: 7164
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 1.18.0-2
+Homepage: https://github.com/msoap/shell2http
+Description: Executing shell commands via HTTP server
+Filename: ./shell2http_1.18.0-2_aarch64.deb
+Size: 2043500
+MD5sum: 260aa71abd16c73175de1503b4740759
+SHA1: 9ce7c19cc2e62ea08e0394b1b98d699d527de1dd
+SHA256: 19e6ad01a9824d4ea853a499289176d9fd8dd4dfdecc3e99a385530328cf9294
 
 Package: shellharden
 Architecture: aarch64
@@ -1757,6 +1797,20 @@ Size: 422304
 MD5sum: 91ffb3230603fb00dbee0f49ad262ca0
 SHA1: b5ed0cd7f69598f0e8c60c380c4c98b145b930da
 SHA256: fed259748ab245d8c798de4fa37059706bf49f7f880e116b1a63fb90453b993c
+
+Package: solidity
+Architecture: aarch64
+Installed-Size: 15728
+Maintainer: @termux
+Version: 0.9.0-1
+Homepage: https://www.soliditylang.org/
+Depends: boost, libc++
+Description: An Ethereum smart contract-oriented language
+Filename: ./solidity_0.9.0-1_aarch64.deb
+Size: 3246484
+MD5sum: bb0a3354a0359ebc6c8e3d93c141cdb2
+SHA1: 44b0c0f6fbc3f49fa86cedbce124a0256508c80f
+SHA256: 29b472de30329b9a01b05358649ca0fc67018689feb9b8fb7753178ea739c1c2
 
 Package: sound-theme-freedesktop
 Architecture: all
@@ -1990,6 +2044,21 @@ MD5sum: 9c9e9e7525ba6e790f9fca6f946987bd
 SHA1: 7ad5d31e6838e84f0d0e681d11bd4d8b8a5440cc
 SHA256: 10764bf7f6e4bb0bc3acabb98e3d4d58bdb9fd72ba88d52ac517f96ea279f081
 
+Package: virustotal-cli
+Architecture: aarch64
+Installed-Size: 11792
+Maintainer: @termux
+Version: 1.3.1-2
+Homepage: https://github.com/VirusTotal/vt-cli
+Breaks: vt-cli
+Replaces: vt-cli
+Description: Command line interface for VirusTotal
+Filename: ./virustotal-cli_1.3.1-2_aarch64.deb
+Size: 3221628
+MD5sum: 383ebe6b1f88498f15eac6ff6364250d
+SHA1: 63d7feccb9f40de79903aff827f72860900367d6
+SHA256: 6007078f931f0ea6b7da577851170dd1da306b0098e2efe633ed6e9cc16ea0ff
+
 Package: vulkan-headers
 Architecture: all
 Installed-Size: 41868
@@ -2074,6 +2143,19 @@ Size: 82760
 MD5sum: ee725b0f6a3e1dbff93fa1dbc8efe413
 SHA1: e0ef83d43ed2a6685bed5fea21c156fabb2f92ff
 SHA256: 3e97334973a0cd73de2c304296653c1618b7517c5f04b58f96d4a8b4f9bcc8a4
+
+Package: zk
+Architecture: aarch64
+Installed-Size: 13396
+Maintainer: @kirasok
+Version: 0.15.7-2
+Homepage: https://zk-org.github.io/zk/
+Description: A plain text note-taking assistant
+Filename: ./zk_0.15.7-2_aarch64.deb
+Size: 3614844
+MD5sum: 2c2e68121ce700f768276d9761627f6b
+SHA1: e16c67ddaffb9ea3524f6ebbf55e0f545379e5d9
+SHA256: 222d92b43b63bf570eaef1d6730ce25323186b78598936ef9d71f8bed325bcce
 
 Package: zrok2
 Architecture: aarch64
