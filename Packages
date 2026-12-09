@@ -1703,6 +1703,20 @@ MD5sum: 3abf1b37aa3392f0fffb592ea2c506a6
 SHA1: 23b69dd33b054633f8df32bbf5da7033e8b37ac8
 SHA256: 1632d400f24d16ff34cba3e2daf134103c6f564cc7ad49874bcf1befacb3e580
 
+Package: sendxmpp
+Architecture: all
+Installed-Size: 60
+Maintainer: @termux
+Version: 1.24-2
+Homepage: https://sendxmpp.hostname.sk/
+Depends: perl, clang, make
+Description: A perl-script to send XMPP (jabber) messages
+Filename: ./sendxmpp_1.24-2_all.deb
+Size: 7592
+MD5sum: 57463f9532e077824693d26d0457328b
+SHA1: 64c3f38a867eea1837dec6fff4d26aa25cdb3948
+SHA256: e9d7d235ce8b1ded8109ee4450acc7f0076c53bf7534bae0236b606f3918e5a5
+
 Package: shellharden
 Architecture: aarch64
 Installed-Size: 412
@@ -1744,6 +1758,20 @@ MD5sum: 91ffb3230603fb00dbee0f49ad262ca0
 SHA1: b5ed0cd7f69598f0e8c60c380c4c98b145b930da
 SHA256: fed259748ab245d8c798de4fa37059706bf49f7f880e116b1a63fb90453b993c
 
+Package: sound-theme-freedesktop
+Architecture: all
+Installed-Size: 576
+Maintainer: @termux
+Version: 0.8-1
+Homepage: https://freedesktop.org/wiki/Specifications/sound-theme-spec
+Depends: libc++
+Description: Freedesktop sound theme
+Filename: ./sound-theme-freedesktop_0.8-1_all.deb
+Size: 373692
+MD5sum: 690bfe9e8564e3e5c29a85eaaa7ae3b5
+SHA1: d19b3c00da0839cd8be8a4a158f76ab68e34b129
+SHA256: dea1c0122b161e106351b1c64e49e12340dcc04762d3057f44456140f50613c8
+
 Package: storj-uplink
 Architecture: aarch64
 Installed-Size: 18208
@@ -1770,6 +1798,34 @@ Size: 5144816
 MD5sum: e3ba555e2c121128f2ad1dc9dd9d7b96
 SHA1: 346128352a97352d2447c56e7d622fa3bf3e527c
 SHA256: 5c1a91d933035f5b044ad4e0a1d411ef542cd7996644704bdbf971d619c33446
+
+Package: tergent
+Architecture: aarch64
+Installed-Size: 652
+Maintainer: @termux
+Version: 1.0.0-6
+Homepage: https://github.com/aeolwyr/tergent
+Depends: termux-api
+Description: A cryptoki/PKCS#11 library for Termux that uses Android Keystore as its backend
+Filename: ./tergent_1.0.0-6_aarch64.deb
+Size: 227336
+MD5sum: 5017c075109ad2a1007c2201cdd8b133
+SHA1: 0c87830d59e1b4727a3a6afb2c2524b8ed92b48d
+SHA256: 49e6479289060a18fb835c6269c267cc1ad6003a8580a3307c6225eb967ec313
+
+Package: termux-create-package
+Architecture: all
+Installed-Size: 232
+Maintainer: @termux
+Version: 0.12.0-4
+Homepage: https://github.com/termux/termux-create-package
+Depends: llvm, python
+Description: Utility to create Termux packages
+Filename: ./termux-create-package_0.12.0-4_all.deb
+Size: 33360
+MD5sum: c38aea0cf880ab97ff115c4cca119067
+SHA1: a51da5c76d3539fcac68dac4993544b62e5abf34
+SHA256: 7b2f18188f609b640263040211ece715d74e593f8eab71df538baa2818426ed5
 
 Package: timewarrior-static
 Architecture: aarch64
@@ -1798,6 +1854,33 @@ Size: 288088
 MD5sum: f44de579c9d0112d1e6a32d606314212
 SHA1: 5cb0cdb08768c2df966f41d981e63f93f70ca7e4
 SHA256: 4f5c23b2e3ca595c7dcde85d78cdae563a829c4481c9f6ecf5644e1c403ca2e4
+
+Package: timidity++
+Architecture: aarch64
+Installed-Size: 912
+Maintainer: @termux
+Version: 2.15.0-3
+Homepage: https://timidity.sourceforge.net/
+Description: MIDI-to-WAVE converter and player
+Filename: ./timidity++_2.15.0-3_aarch64.deb
+Size: 350944
+MD5sum: 2112752ae31aeb2afb91e0db3ea94c3e
+SHA1: 3df5605321ba1eccde3ebd8454361f24c64b2f8e
+SHA256: f449ee4c9ca5ecdad024e0a634b83a26630e753e4c16ca7319308e619a7a0635
+
+Package: tin-summer
+Architecture: aarch64
+Installed-Size: 2372
+Maintainer: @termux
+Version: 1.21.14-3
+Homepage: https://github.com/vmchale/tin-summer
+Conflicts: mono
+Description: Find build artifacts that are taking up disk space
+Filename: ./tin-summer_1.21.14-3_aarch64.deb
+Size: 700824
+MD5sum: fec8aafa083289ab2c10727d02ccc846
+SHA1: 6e9d56ad54eaa0f024c10583c55c5255f11e05dc
+SHA256: 8cc94d47f252620a2ed0cd286460151775df1eb4c3565d6d5cb40548e9139151
 
 Package: tinyfugue
 Architecture: aarch64
