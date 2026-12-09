@@ -1633,6 +1633,33 @@ MD5sum: 380af1f20dfbf0261c1220dde724fe27
 SHA1: 290ca89f81dcb29c9abb3454e65042a8f3b7ebf1
 SHA256: a0b672dfc00e515c0921f41932d7e5c292eff984a2ea61e0d7689bb6c6742f62
 
+Package: rpm
+Architecture: aarch64
+Installed-Size: 3492
+Maintainer: @termux
+Version: 6.1.0-1
+Homepage: https://rpm.org/
+Depends: libandroid-glob, libandroid-spawn, libarchive, libbz2, libgcrypt, libiconv, liblzma, libmagic, libpopt, libsqlite, lua54, readline, zlib, zstd
+Description: RPM Package Manager
+Filename: ./rpm_6.1.0-1_aarch64.deb
+Size: 684200
+MD5sum: 8f494156305d0370060a3affac04e951
+SHA1: be4ad0d95e9fa23d80c48f1715db386e3d8ec77b
+SHA256: d100a763d5ba372d2bcbe16ce75cbe1767a80a8ce68eef8afa253d72e056bb01
+
+Package: rq
+Architecture: aarch64
+Installed-Size: 3336
+Maintainer: @termux
+Version: 1.0.4-3
+Homepage: https://github.com/dflemstr/rq
+Description: A tool for doing record analysis and transformation
+Filename: ./rq_1.0.4-3_aarch64.deb
+Size: 939988
+MD5sum: ab7bb0f0fe9b44e2a113ddff9877a756
+SHA1: 6e56ea71198eb339235a69f07d633c55297075d3
+SHA256: eda15fe52984bffab6eba9b45b18130c064bd058bf4e4e6cd7f136d6940a10ba
+
 Package: rtorrent
 Architecture: aarch64
 Installed-Size: 2208
@@ -1689,6 +1716,20 @@ MD5sum: 5fdb7be6f3661a5cb09777a0ac59beea
 SHA1: 697325460922f482cb735738967d9fc640f68fe2
 SHA256: 6e6c6696b86b253dbe4a7b1b973cfb6298f06953110b6a53e6fee1e4114169c2
 
+Package: sea-orm-cli
+Architecture: aarch64
+Installed-Size: 5932
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 2.0.4-1
+Homepage: https://github.com/SeaQL/sea-orm
+Depends: openssl
+Description: Command line utility for SeaORM, an async & dynamic ORM for Rust
+Filename: ./sea-orm-cli_2.0.4-1_aarch64.deb
+Size: 2004836
+MD5sum: d44499eb83d6672a4a825cee04e35e00
+SHA1: c57cfa58a98e10731a11ba548c4737f7aa5b4d83
+SHA256: d7443aef20911ebafcdd57013a8290fa8c941d33585606ca530a5eb400c6971d
+
 Package: seccure
 Architecture: aarch64
 Installed-Size: 108
@@ -1702,6 +1743,19 @@ Size: 23056
 MD5sum: 3abf1b37aa3392f0fffb592ea2c506a6
 SHA1: 23b69dd33b054633f8df32bbf5da7033e8b37ac8
 SHA256: 1632d400f24d16ff34cba3e2daf134103c6f564cc7ad49874bcf1befacb3e580
+
+Package: selene
+Architecture: aarch64
+Installed-Size: 6960
+Maintainer: Gouranga Das Samrat <gouranga.das.khulna@gmail.com>
+Version: 0.33.0-1
+Homepage: https://kampfkarren.github.io/selene/
+Description: A blazing-fast modern Lua linter written in Rust
+Filename: ./selene_0.33.0-1_aarch64.deb
+Size: 2026748
+MD5sum: 5518b8027d6f8fe481f97db5f196c48a
+SHA1: 8e0cd841e4e863e39e83c89c363597d54283e120
+SHA256: 87820c2405cc6f104421a6928fa3e2961778b4130ea3769a0795ba9b43acb08f
 
 Package: sendme
 Architecture: aarch64
@@ -1743,6 +1797,20 @@ Size: 2739064
 MD5sum: 81c7d5660181b0efa81a5c6f9062dffc
 SHA1: ae845c808d594a7780d3e99ae242127288d4d615
 SHA256: e62ef8bb106b03cf378a63360715a041a10482005e5b04bca07e135425e89c22
+
+Package: sheldon
+Architecture: aarch64
+Installed-Size: 4644
+Maintainer: @termux
+Version: 0.8.6-1
+Homepage: https://sheldon.cli.rs/
+Depends: libcurl, libssh2, openssl, zlib
+Description: Fast, configurable, shell plugin manager
+Filename: ./sheldon_0.8.6-1_aarch64.deb
+Size: 1460908
+MD5sum: 72784944b6b0b27d21583a8cae33ef85
+SHA1: 799891f6f4649a675436ec891efc7295cee0f52c
+SHA256: dc6c9a0da643e6f29d57c7ffdb9512f6e50b41488c4353e6b60f9af52bc54d59
 
 Package: shell2http
 Architecture: aarch64
@@ -1866,6 +1934,19 @@ Size: 227336
 MD5sum: 5017c075109ad2a1007c2201cdd8b133
 SHA1: 0c87830d59e1b4727a3a6afb2c2524b8ed92b48d
 SHA256: 49e6479289060a18fb835c6269c267cc1ad6003a8580a3307c6225eb967ec313
+
+Package: termimage
+Architecture: aarch64
+Installed-Size: 2516
+Maintainer: @termux
+Version: 1.2.1-2
+Homepage: https://github.com/nabijaczleweli/termimage
+Description: Terminal image viewer
+Filename: ./termimage_1.2.1-2_aarch64.deb
+Size: 782856
+MD5sum: 01b8b98fe2331ead40e17fb00471817e
+SHA1: d4fa185b604a948c20595b2ee1a5cd7e3b79ff02
+SHA256: b952f42c1abe5300b72f672b4aa22d5784d0031bd63ed5152475846fffa5fd6a
 
 Package: termux-create-package
 Architecture: all
