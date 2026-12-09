@@ -1465,6 +1465,25 @@ MD5sum: f0bf7d9e857715a3fc730787e51cf70b
 SHA1: 0adce19de271e803e5d42b65d110d3ba9af272e2
 SHA256: 910e09cfb0fd4cac86c9cce2b620d656beb984d898f70872e06f5c9d9133b872
 
+Package: nodejs-lts
+Architecture: aarch64
+Installed-Size: 48032
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 24.23.0-1
+Homepage: https://nodejs.org/
+Breaks: nodejs-dev
+Depends: libc++, openssl, c-ares, libicu, libsqlite, zlib
+Conflicts: nodejs, nodejs-current
+Recommends: npm
+Replaces: nodejs-current, nodejs-dev
+Suggests: clang, make, pkg-config, python
+Description: Open Source, cross-platform JavaScript runtime environment
+Filename: ./nodejs-lts_24.23.0-1_aarch64.deb
+Size: 10038888
+MD5sum: 22d4afae063679affe1a7ca73626303f
+SHA1: d7a2cf50a9a8aa7aca25374c3dcd29fd63e95af8
+SHA256: 8891f0d469f809d4335df2a70de323d3b266cb344f76bd2a44c198dbbb577786
+
 Package: oci-cli
 Architecture: aarch64
 Installed-Size: 68904
