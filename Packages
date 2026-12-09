@@ -809,6 +809,33 @@ MD5sum: 3b5fabbb21220a56429d4cf9ab1209f1
 SHA1: 61eab4112c509d69b007c2b6242a6b5e29f73b93
 SHA256: 0298146560687d32b5a548ca58d0a8795db9c29ac633a6518d51dbab203a6f28
 
+Package: libcap-ng-static
+Architecture: aarch64
+Installed-Size: 72
+Maintainer: @termux
+Version: 2:1.0-1
+Homepage: https://people.redhat.com/sgrubb/libcap-ng/
+Depends: libcap-ng (= 2:1.0-1)
+Description: Static libraries for libcap-ng
+Filename: ./libcap-ng-static_2:1.0-1_aarch64.deb
+Size: 10532
+MD5sum: b9de9561ba6269a60ba0d7e3e218dfc0
+SHA1: 1afe95f3a6327c4887bfde87f904cba2f02e6029
+SHA256: 720e27044e66a620672bf5507d629ca7ee37a21d2c1317d45d4a710faf17f0a6
+
+Package: libcap-ng
+Architecture: aarch64
+Installed-Size: 332
+Maintainer: @termux
+Version: 2:1.0-1
+Homepage: https://people.redhat.com/sgrubb/libcap-ng/
+Description: Library making programming with POSIX capabilities easier than traditional libcap
+Filename: ./libcap-ng_2:1.0-1_aarch64.deb
+Size: 62672
+MD5sum: ae058e97828abf2e7c01968474e2cd6f
+SHA1: 779ccb277a748c0acdb0c03a02a1c17c82d19fdc
+SHA256: 76962f1729a27861f1bababe47e58055071b6438276e8da79ea15049a2835932
+
 Package: libduckdb-static
 Architecture: aarch64
 Installed-Size: 174112
