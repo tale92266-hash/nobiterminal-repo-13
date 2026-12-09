@@ -111,6 +111,20 @@ MD5sum: d263899f0f8265b7482d742f9dfcb6d5
 SHA1: 2f5991f9810cbeab6466e5c4304889e5c50f768a
 SHA256: 8917ad1755324d009a3c3a4a913cd3346d6ec5a0c2176933882e6574cede1f28
 
+Package: bat
+Architecture: aarch64
+Installed-Size: 7064
+Maintainer: @termux
+Version: 0.27.0-1
+Homepage: https://github.com/sharkdp/bat
+Depends: less
+Description: A cat(1) clone with wings
+Filename: ./bat_0.27.0-1_aarch64.deb
+Size: 2827432
+MD5sum: 08be5f823eb06e3ddd49973919277916
+SHA1: 501b77b8e5af8f65cf36ba87a2eb8cd3455cad57
+SHA256: 146c1e7e9b2a4a6324f6edb514904e2b46db4ea40f59ac5d551e87ab5a3fcf4a
+
 Package: ca-certificates-java
 Architecture: all
 Installed-Size: 168
@@ -403,6 +417,20 @@ MD5sum: e925bd9e37d1cca8eddae2a42d9e58e0
 SHA1: 8b9b08feb8142a4acb425d6f7120a50621e36295
 SHA256: a98a634a45be5e1bdcb78ce210acca1cd1d3ecbfb3da995cce6699eae0ea0d1a
 
+Package: dumbpipe
+Architecture: aarch64
+Installed-Size: 7200
+Maintainer: @termux
+Version: 0.40.3-1
+Homepage: https://www.dumbpipe.dev/
+Depends: resolv-conf
+Description: A CLI tool to pipe data over the network, with NAT hole punching
+Filename: ./dumbpipe_0.40.3-1_aarch64.deb
+Size: 2478088
+MD5sum: be70cf3c2cffb44f4916a837fe40b72e
+SHA1: 477af079f3530d04b3dafabb5c09357c7e7b8c84
+SHA256: 829a9dd925da0cfb5e10d8d601c8a7fd58b84fdd26a074441491f9845401dcd3
+
 Package: dust
 Architecture: aarch64
 Installed-Size: 2596
@@ -603,6 +631,20 @@ MD5sum: 1a68a5a1bca9120b8cb0008229d1b050
 SHA1: 507d91c145e483d1638386f894ac0f32d1aae3f6
 SHA256: df10588e353520f41d43c912c96c7f59ca68ec10ff7845e025b960a7feaf0b7b
 
+Package: gecode
+Architecture: aarch64
+Installed-Size: 23772
+Maintainer: @termux
+Version: 6.6.2-1
+Homepage: https://www.gecode.dev/
+Depends: libc++
+Description: Generic Constraint Development Environment
+Filename: ./gecode_6.6.2-1_aarch64.deb
+Size: 2996844
+MD5sum: 4e66a060a7a1e447d740df1962d37cdb
+SHA1: 435dd92e4df7d045a9b50ffabdda75305edd3514
+SHA256: 6feb9f222f06fc739eeb652206fbea70ba1b65dec169da79bac78b51b73903c6
+
 Package: gifsicle
 Architecture: aarch64
 Installed-Size: 360
@@ -643,6 +685,20 @@ Size: 13238952
 MD5sum: eb189816f8be4d45ae490bf9232fd18d
 SHA1: d00593d4ceb483659e22213ab281b544323c51fb
 SHA256: b41e9533fa09758ac097e7cd22bc287f1d2775ab6b71aa74b0dcd27367b5c2a2
+
+Package: glslang
+Architecture: aarch64
+Installed-Size: 15596
+Maintainer: @termux
+Version: 16.7.0-1
+Homepage: https://github.com/KhronosGroup/glslang
+Depends: libc++
+Description: OpenGL and OpenGL ES shader front end and validator
+Filename: ./glslang_16.7.0-1_aarch64.deb
+Size: 2464536
+MD5sum: 19e359500af2d9a86c8af916698a10a7
+SHA1: 61917cb82d1ccb8319437c934e89be542ef6295a
+SHA256: e2b6e3cdef33963d25205fc3747fceb9d17ce29cf2dfcd107232cc4fa073af11
 
 Package: goose
 Architecture: aarch64
@@ -2323,6 +2379,20 @@ MD5sum: 260aa71abd16c73175de1503b4740759
 SHA1: 9ce7c19cc2e62ea08e0394b1b98d699d527de1dd
 SHA256: 19e6ad01a9824d4ea853a499289176d9fd8dd4dfdecc3e99a385530328cf9294
 
+Package: shellcheck
+Architecture: aarch64
+Installed-Size: 20632
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 0.12.0-1
+Homepage: https://www.shellcheck.net/
+Depends: libandroid-posix-semaphore, libandroid-utimes, libffi, libgmp, libiconv
+Description: Shell script analysis tool
+Filename: ./shellcheck_0.12.0-1_aarch64.deb
+Size: 2654632
+MD5sum: 00f3d69fce91acde45af1e6ea080d6a2
+SHA1: 34d5728a2a5ea2bdbf60d63a6622e8aeed208d98
+SHA256: 2c09ffb766bf1a585db3fc89877c05a38de196195538ed18a93ab210e7dcfcf2
+
 Package: shellharden
 Architecture: aarch64
 Installed-Size: 412
@@ -2419,6 +2489,20 @@ Size: 694840
 MD5sum: 79faa66a09694b69ddc46f924b321b64
 SHA1: 8fad9d73caf2b0020d55b69bef452739726c7b1b
 SHA256: 7aa4a36d28aee22e7a53d21386de3f35368f2f07adc466f32d07bd5d2871510a
+
+Package: starship
+Architecture: aarch64
+Installed-Size: 9592
+Maintainer: Joshua Kahn <tom@termux.dev>
+Version: 1.28.0-1
+Homepage: https://starship.rs
+Suggests: nerdfix, taplo
+Description: A minimal, blazing fast, and extremely customizable prompt for any shell
+Filename: ./starship_1.28.0-1_aarch64.deb
+Size: 2723004
+MD5sum: d12a67830a59fe5aea6d6402321cf8ec
+SHA1: ec5092fe7b95313ce52cd655ded9fcd37bcb4c1d
+SHA256: 711bd37544a5e20ae4ed062df2b2bf31a9465ead9425bf8cf4ca77f2d06409d7
 
 Package: storj-uplink
 Architecture: aarch64
