@@ -686,6 +686,20 @@ MD5sum: eb189816f8be4d45ae490bf9232fd18d
 SHA1: d00593d4ceb483659e22213ab281b544323c51fb
 SHA256: b41e9533fa09758ac097e7cd22bc287f1d2775ab6b71aa74b0dcd27367b5c2a2
 
+Package: glow
+Architecture: aarch64
+Installed-Size: 21512
+Maintainer: @termux
+Version: 3.1.0-1
+Homepage: https://github.com/charmbracelet/glow
+Suggests: git
+Description: Render markdown on the CLI, with pizzazz!
+Filename: ./glow_3.1.0-1_aarch64.deb
+Size: 5367220
+MD5sum: a289d2668dd5bce82df6bbd2b19bffea
+SHA1: 6aae3a6c37b2d08fab4dc0ee9617c21efe1cf22e
+SHA256: 99519169fa4a8d177425bc6e8e7ed48719d0b7d7a37c1f47ff75f2e8f07618d5
+
 Package: glslang
 Architecture: aarch64
 Installed-Size: 15596
@@ -794,6 +808,20 @@ Size: 4830724
 MD5sum: eaba9cb73dce985a6cf35a685c301a28
 SHA1: c73b083e4b48753c549dfee80e0f4227dad19d23
 SHA256: 919e1c0d4ba6f8458e97e946686a0373e933f57b342cdc79de4da59a01494970
+
+Package: hcloud
+Architecture: aarch64
+Installed-Size: 20692
+Maintainer: @termux
+Version: 1.72.1-1
+Homepage: https://github.com/hetznercloud/cli
+Depends: resolv-conf
+Description: Hetzner Cloud command line client
+Filename: ./hcloud_1.72.1-1_aarch64.deb
+Size: 4877256
+MD5sum: bda583bf0c8b651eb92039cb99e00104
+SHA1: b744bac9d98831b2f121430fb73cc5676a1674eb
+SHA256: 619361ea66320cfb0e82e49e8ad8c4729cd3cd603319763d13b51462b7b8c824
 
 Package: hk
 Architecture: aarch64
@@ -925,6 +953,21 @@ Size: 15392728
 MD5sum: 53309f491522746f5b4a16e975eee781
 SHA1: 731b5a3cabc7a792139153c11ca5e0c2c8e4e5a6
 SHA256: 68788cf6128094123ac4f3d4a069de25707c32941b8c61cd2db2b1abcbbddf8f
+
+Package: lazygit
+Architecture: aarch64
+Installed-Size: 22252
+Maintainer: Krishna kanhaiya @kcubeterm
+Version: 0.67.0-1
+Homepage: https://github.com/jesseduffield/lazygit
+Recommends: git
+Suggests: diff-so-fancy
+Description: Simple terminal UI for git commands
+Filename: ./lazygit_0.67.0-1_aarch64.deb
+Size: 5181980
+MD5sum: e7882ef2ac4c4f866e606fc99e53387b
+SHA1: 86a3dc6f54f895c86ec5a87f3c63852cc509e71a
+SHA256: b3f9c44f78709b7f9cc54e2e44b38af609bc24a52373c275982782f9a08b73d4
 
 Package: ldc
 Architecture: aarch64
@@ -1526,6 +1569,23 @@ MD5sum: 84f87e86afdcdb224f03b88560f390fc
 SHA1: 2937b0808002ab1830d558ccf96769d149e2430e
 SHA256: f132ab89234a66b41eb7468fce2165638dff400b3763cb9b710f1d8858cbd2b9
 
+Package: lyrebird
+Architecture: aarch64
+Installed-Size: 18460
+Maintainer: @termux
+Version: 0.10.1-1
+Homepage: https://gitlab.torproject.org/tpo/anti-censorship/pluggable-transports
+Breaks: obfs4proxy
+Depends: tor
+Replaces: obfs4proxy
+Provides: obfs4proxy
+Description: A pluggable transport plugin for Tor
+Filename: ./lyrebird_0.10.1-1_aarch64.deb
+Size: 4650320
+MD5sum: ad303e431feac2fe418223c5b451c84d
+SHA1: e4ce1af1a88fe95df710d3b58be06fdb17393320
+SHA256: 0513d4a7ce1fc114f297aa74b7458f3125941e952951e4bdcd158f2a2e35d530
+
 Package: matterircd
 Architecture: aarch64
 Installed-Size: 33404
@@ -1623,6 +1683,21 @@ Size: 4477184
 MD5sum: b03e50a6baae3bd97b4fa679d1259b0b
 SHA1: 7945f788ae1dec60c112915d8bd105a6bb67a517
 SHA256: 45f59fd636f74af3dae6dc0c8df1496d7487259b58848f1f71d8f85078f36cdf
+
+Package: moor
+Architecture: aarch64
+Installed-Size: 22904
+Maintainer: @termux
+Version: 2.19.9-1
+Homepage: https://github.com/walles/moor
+Conflicts: moar
+Replaces: moar
+Description: A pager designed to just do the right thing without any configuration
+Filename: ./moor_2.19.9-1_aarch64.deb
+Size: 4485600
+MD5sum: fdd122e3fd51b452aecfebf2c10fa8bb
+SHA1: fc8bba34d7321b92ccf56e616dbb2c0b5bd2d4e9
+SHA256: 7bfb7ab6455e7366665511d995cb2f8ca688c3751127171e463caee70aa389a3
 
 Package: mp3cat-go
 Architecture: aarch64
@@ -2602,6 +2677,19 @@ MD5sum: c38aea0cf880ab97ff115c4cca119067
 SHA1: a51da5c76d3539fcac68dac4993544b62e5abf34
 SHA256: 7b2f18188f609b640263040211ece715d74e593f8eab71df538baa2818426ed5
 
+Package: tgpt
+Architecture: aarch64
+Installed-Size: 18124
+Maintainer: @termux
+Version: 2.17.0-1
+Homepage: https://github.com/aandrew-me/tgpt
+Description: AI Chatbots in terminal without needing API keys
+Filename: ./tgpt_2.17.0-1_aarch64.deb
+Size: 4676832
+MD5sum: 9a927c20c811f88ed0dae453df8e6615
+SHA1: 1a09df526d179317ddfa2cf7ffa295a075002eb9
+SHA256: 6173f47c0b3243740bb46a1f93d1a05c3ea689e25f1caef9c8e9b50a14fc7007
+
 Package: timewarrior-static
 Architecture: aarch64
 Installed-Size: 1568
@@ -2670,6 +2758,20 @@ Size: 301184
 MD5sum: 25741ac6550ae97951a142b5a67883eb
 SHA1: be8c57be4d94ee278a7c1581d889ea8edda5e408
 SHA256: e287e1db4f8fb5adc85bf31cec607a5f1433397de4205c866cfd4285f8ef3116
+
+Package: tor
+Architecture: aarch64
+Installed-Size: 30732
+Maintainer: @termux
+Version: 0.4.9.18-1
+Homepage: https://www.torproject.org
+Depends: libevent, liblzma, openssl, resolv-conf, zlib
+Description: The Onion Router anonymizing overlay network
+Filename: ./tor_0.4.9.18-1_aarch64.deb
+Size: 3621888
+MD5sum: 2839832d2b46c96686c870c4bb530fe2
+SHA1: 5f820a51afbd94ebbfc515e9c665256cdd3e5487
+SHA256: f63e41bddd444a87ce9a21d724c729bb38e658d20f1fbc2f4915b37fe4cf11d2
 
 Package: tuicr
 Architecture: aarch64
