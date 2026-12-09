@@ -265,6 +265,20 @@ MD5sum: 238b253f665e6212fb481859a6753037
 SHA1: b1cb00fdb059aadee69f7951ba1077cb54a1af65
 SHA256: 59f6d62c2e044effa7702ed2ab6ee7b3fb8a974f1610196402b1360b08e4c4c4
 
+Package: command-not-found
+Architecture: aarch64
+Installed-Size: 728
+Maintainer: Yaksh Bariya <thunder-coding@termux.dev>
+Version: 3.5.0-24
+Homepage: https://github.com/termux/command-not-found
+Depends: libc++
+Description: Suggest installation of packages in interactive shell sessions
+Filename: ./command-not-found_3.5.0-24_aarch64.deb
+Size: 117056
+MD5sum: e366dbe1658b44b35dd70f4c0ed2a6ab
+SHA1: 83fb6ee198a084c059b6541d5482a36d2ac7942f
+SHA256: b6c12ffd0b2010077272a19c6d4873eb392a7dd5791dfeafd8fae01cfb5dc212
+
 Package: croc
 Architecture: aarch64
 Installed-Size: 22640
@@ -502,6 +516,34 @@ MD5sum: c0e3b7d103aedb0d2947c74c912c0028
 SHA1: 2d0bfbd7a894f7df5bd90fd189cb9f1ddf807143
 SHA256: 2b3200a1616f99d3abe79919e0ca98fa7611c3e944d6767bed370180f08c1a78
 
+Package: game-music-emu-static
+Architecture: aarch64
+Installed-Size: 684
+Maintainer: @termux
+Version: 0.6.6-1
+Homepage: https://github.com/libgme/game-music-emu
+Depends: game-music-emu (= 0.6.6-1)
+Description: Static libraries for game-music-emu
+Filename: ./game-music-emu-static_0.6.6-1_aarch64.deb
+Size: 162324
+MD5sum: 07cc3f4e3c2287b28bca7b1183345b72
+SHA1: 4e8f67bc4b920402efabb89f91b040c40460358d
+SHA256: aa3ac55285e8f14b58f27f9c03d42152425a484764a10c1a5b3812583d20ae77
+
+Package: game-music-emu
+Architecture: aarch64
+Installed-Size: 396
+Maintainer: @termux
+Version: 0.6.6-1
+Homepage: https://github.com/libgme/game-music-emu
+Depends: libc++, zlib
+Description: A collection of video game music file emulators
+Filename: ./game-music-emu_0.6.6-1_aarch64.deb
+Size: 132308
+MD5sum: d8461ad307c5df4c2e6be812bbb80423
+SHA1: 3c1afe176ff231f48f640a3cd4788b3c1a666fa0
+SHA256: 01bf7687e4ec8f08ee6b15c2c5b3735a94398c2aed21d2e6c8d867cfb402096a
+
 Package: garage
 Architecture: aarch64
 Installed-Size: 36816
@@ -737,6 +779,21 @@ MD5sum: 853613f15b1e922194e4cfac9c7ad0c8
 SHA1: 25a09d1d145a7b84682aa818cfa12e0ea9bfcd7d
 SHA256: b4a4871a3fbeba1c5471ad9769f7aec2f7707e1a1b915442a6057ac2c9ec47ea
 
+Package: keychain
+Architecture: all
+Installed-Size: 160
+Maintainer: @termux
+Version: 3.0.11-1
+Homepage: https://kernel-seeds.org/projects/keychain/
+Depends: python
+Suggests: gnupg, openssh
+Description: Keychain manager for ssh-agent and gpg-agent
+Filename: ./keychain_3.0.11-1_all.deb
+Size: 119436
+MD5sum: 5f487aa4976d92d9a3a7a3b6bd88cdbc
+SHA1: a9c78b2cfaf029760f3dd3922139013152cb3be7
+SHA256: bc37a1abc3ff472aadfa5e46daea2ed96a4cba567b2454105c003718ca62911b
+
 Package: kubecolor
 Architecture: aarch64
 Installed-Size: 7064
@@ -822,6 +879,48 @@ Size: 310904
 MD5sum: 3b5fabbb21220a56429d4cf9ab1209f1
 SHA1: 61eab4112c509d69b007c2b6242a6b5e29f73b93
 SHA256: 0298146560687d32b5a548ca58d0a8795db9c29ac633a6518d51dbab203a6f28
+
+Package: libbluray-static
+Architecture: aarch64
+Installed-Size: 548
+Maintainer: @termux
+Version: 1.5.2-1
+Homepage: https://code.videolan.org/videolan/libbluray/
+Depends: libbluray (= 1.5.2-1)
+Description: Static libraries for libbluray
+Filename: ./libbluray-static_1.5.2-1_aarch64.deb
+Size: 120296
+MD5sum: 3970b3649aaf0bead8040ef46eaee770
+SHA1: 0e330e9952673441e7c42a1b341c7bd740648ac6
+SHA256: 54e729740a639ee33acc31b7c27a5388c83a8961f97cd6e425c0b640e9938a1a
+
+Package: libbluray-utils
+Architecture: aarch64
+Installed-Size: 60
+Maintainer: @termux
+Version: 1.5.2-1
+Homepage: https://code.videolan.org/videolan/libbluray/
+Depends: libbluray (= 1.5.2-1)
+Description: Example utilities for libbluray
+Filename: ./libbluray-utils_1.5.2-1_aarch64.deb
+Size: 7124
+MD5sum: 83aa3b6f800e100239d0fcfe96eb9d83
+SHA1: f11499a92a9f7708e5ad26fbf9f920aaee70b703
+SHA256: 5793496907d70472bef57e7c24b52dd3d0d2eb698e26d5d03e2d9f455df94c31
+
+Package: libbluray
+Architecture: aarch64
+Installed-Size: 392
+Maintainer: @termux
+Version: 1.5.2-1
+Homepage: https://code.videolan.org/videolan/libbluray/
+Depends: fontconfig, freetype, libudfread, libxml2
+Description: An open-source library designed for Blu-Ray Discs playback for media players
+Filename: ./libbluray_1.5.2-1_aarch64.deb
+Size: 111772
+MD5sum: 0d6b5fdba2ce3eb8b9860dd3ccdd0e80
+SHA1: 12bbe08bb71b95259723d25ab0c9c6fd667d23d1
+SHA256: c210ef9d6fe1fe2e62c7d7183b0ad7a7f643a1dc55792767c72422f421863071
 
 Package: libcap-ng-static
 Architecture: aarch64
@@ -1351,6 +1450,22 @@ Size: 136240
 MD5sum: ecec57a5c30e644f2aba295c1dd78434
 SHA1: 5616ee7e2df2fd68137cdd60f2d11759e0cfc506
 SHA256: 7dfb4c7e93729489fb5faca522881801b93640e7d88ed7a8946c609184844a32
+
+Package: memcached
+Architecture: aarch64
+Installed-Size: 512
+Maintainer: @termux
+Version: 1.6.46-1
+Homepage: https://memcached.org/
+Breaks: memcached-dev
+Depends: libevent, libsasl
+Replaces: memcached-dev
+Description: Free & open source, high-performance, distributed memory object caching system
+Filename: ./memcached_1.6.46-1_aarch64.deb
+Size: 142220
+MD5sum: b8cebc2fb558574675cd79db0605f499
+SHA1: 91f85fb3184b67a7a3530ac2da1f64df3daa31c0
+SHA256: b0d499141d074755c524c319eeb9db522e1362dc6a64bf2666150d73768cd4e4
 
 Package: miller
 Architecture: aarch64
@@ -2490,6 +2605,19 @@ MD5sum: 3de214477c45a401a921b4226d35e1bb
 SHA1: 5526b87280c830b6e79ff0c6189cc1851dc7ff06
 SHA256: f7a32710b471518ed93d1ec24f2f84b8a451e86fc0a41f7f63a2adbcad61d1bc
 
+Package: vulkan-headers
+Architecture: all
+Installed-Size: 41912
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Headers
+Description: Vulkan Header files and API registry
+Filename: ./vulkan-headers_1.4.370-1_all.deb
+Size: 1964360
+MD5sum: 2d98522796132039dabeca9666430bf7
+SHA1: bb8b95cf6297a8e49667549e2b9fa8e1c7a5c98b
+SHA256: 00e05253ae155b3d92a5d44c79c5597b3d40259ce7d66ba0f7c893a67fd8974c
+
 Package: vulkan-loader-generic
 Architecture: aarch64
 Installed-Size: 656
@@ -2505,6 +2633,22 @@ Size: 144672
 MD5sum: e025bd26f1ecc0a5d48bfb66d9eeaf40
 SHA1: 5a9b00f77faba3df145bb9afa559e2dccdc5e4f6
 SHA256: df2e2cb3fb3cf629f0bcb4b06cc4ddb95337707c5f18ededcb1e1b9c6e929842
+
+Package: vulkan-loader-generic
+Architecture: aarch64
+Installed-Size: 660
+Maintainer: @termux
+Version: 1.4.370-1
+Homepage: https://github.com/KhronosGroup/Vulkan-Loader
+Conflicts: vulkan-loader-android
+Recommends: vulkan-icd
+Provides: vulkan-loader-android
+Description: Vulkan Loader
+Filename: ./vulkan-loader-generic_1.4.370-1_aarch64.deb
+Size: 144700
+MD5sum: 6ac6161705b446c8865cb4a009d17683
+SHA1: df5f3ada8daf9be59690e7411f271f1590ebffae
+SHA256: 3ad577cbd729d108a06286da376e4207cd8943a878e62e729634eaa67af172a0
 
 Package: vulkan-tools
 Architecture: aarch64
