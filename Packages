@@ -1948,6 +1948,20 @@ MD5sum: 2a7ab931e091201d5c0a5e4330110fde
 SHA1: 0439be0280ab7c71c2b134f28f6d949b8e2b91cc
 SHA256: 8d2334057de0c40c709b334509e6d0870a8e378c49f6946a6288ec069be3899a
 
+Package: playerctl
+Architecture: aarch64
+Installed-Size: 388
+Maintainer: @Keytaro2
+Version: 2.4.1-1
+Homepage: https://github.com/altdesktop/playerctl
+Depends: glib
+Description: MPRIS command-line controller and library
+Filename: ./playerctl_2.4.1-1_aarch64.deb
+Size: 69456
+MD5sum: 3a1098a4f79f15d8f0862c7a6afc7086
+SHA1: e290ab0541d1dda31241678ffcc4227e0fc7102e
+SHA256: 83c2901f38017bd9295ce9c0fc9ee61f0e8c8ba275e72e0b966289bb74252778
+
 Package: pnpm
 Architecture: aarch64
 Installed-Size: 48044
