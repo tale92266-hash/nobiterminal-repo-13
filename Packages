@@ -279,6 +279,19 @@ MD5sum: 25856e633dbfb612f61aa80b27ede1ea
 SHA1: 24a324c3ea774cd0347e8324544af9657f7bc4fe
 SHA256: 607372bfa503927fbce2af34488a12d2e7b9c3205f34ebc637b86296e5c5c56c
 
+Package: cmocka
+Architecture: aarch64
+Installed-Size: 400
+Maintainer: @termux
+Version: 2.0.5-1
+Homepage: https://cmocka.org/
+Description: cmocka is an unit testing framework for C
+Filename: ./cmocka_2.0.5-1_aarch64.deb
+Size: 49460
+MD5sum: 35fb272ff1e7ebe6b513ca36cb33786f
+SHA1: 10816983ee5176918504a37fed5b96b810ab1662
+SHA256: 04d9a30697d8d27a60091a65abd815050b33f3d8d483e17b217f1163bc6935f3
+
 Package: codon
 Architecture: aarch64
 Installed-Size: 220436
