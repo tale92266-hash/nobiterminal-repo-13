@@ -2441,6 +2441,19 @@ MD5sum: 81c7d5660181b0efa81a5c6f9062dffc
 SHA1: ae845c808d594a7780d3e99ae242127288d4d615
 SHA256: e62ef8bb106b03cf378a63360715a041a10482005e5b04bca07e135425e89c22
 
+Package: sensible-utils
+Architecture: all
+Installed-Size: 88
+Maintainer: @termux
+Version: 0.0.26-1
+Homepage: https://packages.debian.org/sid/sensible-utils
+Description: Small utilities used by programs to sensibly select and spawn an appropriate browser, editor, or pager
+Filename: ./sensible-utils_0.0.26-1_all.deb
+Size: 6020
+MD5sum: f408135ec09a29c66c812bf22fe62b2e
+SHA1: 7a37427fe21269b5df66c1158cb56fbc44a7e1ad
+SHA256: a136acea54b4704a57fc121aec87d2e63aad21dd3c7182c2e396365db0622304
+
 Package: shc
 Architecture: aarch64
 Installed-Size: 108
