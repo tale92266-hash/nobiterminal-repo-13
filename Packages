@@ -2914,6 +2914,20 @@ MD5sum: c38aea0cf880ab97ff115c4cca119067
 SHA1: a51da5c76d3539fcac68dac4993544b62e5abf34
 SHA256: 7b2f18188f609b640263040211ece715d74e593f8eab71df538baa2818426ed5
 
+Package: termux-keyring
+Architecture: all
+Installed-Size: 196
+Maintainer: @termux
+Version: 3.15-1
+Homepage: https://github.com/termux
+Essential: yes
+Description: GPG public keys for the official Termux repositories
+Filename: ./termux-keyring_3.15-1_all.deb
+Size: 47712
+MD5sum: 3d617d96e15e04ad65e9220f4234c348
+SHA1: a32b3eea8c645ed4a7c2db1cec8d521789b809c2
+SHA256: ae743b91a22aac74af76a0be6f10a61206e1b6b99c149594f5d31ce96b5d1041
+
 Package: tgpt
 Architecture: aarch64
 Installed-Size: 18124
