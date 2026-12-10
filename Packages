@@ -197,6 +197,20 @@ MD5sum: ee516c10197fdefcf365538864d2410a
 SHA1: d2282ae23d2cc31729963ba4963af9c7c29dcf51
 SHA256: 6f48d04f262a28f75824a5d4edb748f3f5bbf65312db1be2575726cd30e68774
 
+Package: ccextractor
+Architecture: aarch64
+Installed-Size: 2332
+Maintainer: @termux
+Version: 0.96.6-2
+Homepage: https://ccextractor.org/
+Depends: freetype, gpac, libiconv, libmd, libpng, libprotobuf-c, utf8proc
+Description: A tool used to produce subtitles for TV recordings
+Filename: ./ccextractor_0.96.6-2_aarch64.deb
+Size: 823936
+MD5sum: 3f4c4a79b16ac6746aadba201c5f2296
+SHA1: 001c08a83e0df151c8e1ab90219f130a7ecabd2a
+SHA256: 697cefc4ae52c6c1ee1f230944a9246b548e84022a59161d4bb9ec8af6cbbf7d
+
 Package: cfengine-static
 Architecture: aarch64
 Installed-Size: 8200
