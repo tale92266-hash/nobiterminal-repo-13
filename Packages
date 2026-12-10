@@ -1342,6 +1342,20 @@ MD5sum: c3590eb93c2cc6744b5f05d378c1c1b2
 SHA1: d476082d6bfff8590660b4bfca42575ce67ef1bc
 SHA256: 38a79d88415c394c1cdb27cbf7db5af8e2e9c04e260249d7b549f0cce8613384
 
+Package: libre2
+Architecture: aarch64
+Installed-Size: 624
+Maintainer: @termux
+Version: 2026-12-08-1
+Homepage: https://github.com/google/re2
+Depends: abseil-cpp, libc++
+Description: A regular expression library
+Filename: ./libre2_2026-12-08-1_aarch64.deb
+Size: 166284
+MD5sum: 93ea4b07a3925eb6a0975efab016bd20
+SHA1: ec6023f65e2aed25f90c53ea6b4bae8127fce470
+SHA256: 2c8c8f11e2ad1ce4aae8117cc771d6923af88d95c7c86e9933ecdc35d9ff2917
+
 Package: librime
 Architecture: aarch64
 Installed-Size: 3656
