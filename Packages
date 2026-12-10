@@ -3249,6 +3249,20 @@ MD5sum: 28effe2202d7834cb7138537b802c1a0
 SHA1: 0789f04ddacb0cd4724b371ee0635cdef0ed4e80
 SHA256: 0b3eb030a6c24a383064c9384f29bc1cf9de7243d8283783c95225d4084889ac
 
+Package: yt-dlp-ejs
+Architecture: all
+Installed-Size: 256
+Maintainer: @termux
+Version: 0.9.0-1
+Homepage: https://github.com/yt-dlp/ejs
+Depends: deno | nodejs | nodejs-lts, python
+Description: External JavaScript for yt-dlp supporting many runtimes
+Filename: ./yt-dlp-ejs_0.9.0-1_all.deb
+Size: 42908
+MD5sum: 3a1dde55a791837be9bb7d296e73c777
+SHA1: 83ae56504d8e5037c4119823b9e821a4d2107c09
+SHA256: ef3235228353675123c89d666e3e6e01d6ea245ba9bf48097a3e8895cad48119
+
 Package: zipios
 Architecture: aarch64
 Installed-Size: 516
