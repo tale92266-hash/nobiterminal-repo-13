@@ -1739,6 +1739,20 @@ MD5sum: f3de0d7cb00ea9398639861bc5f014d1
 SHA1: 66cf213032ad8d5e762fb0df0640532c1cf252a0
 SHA256: efc611b2a65c0583f7eedc4defe79111ffb734301a98783665526f8a0a29d4e4
 
+Package: minisign
+Architecture: aarch64
+Installed-Size: 104
+Maintainer: @termux
+Version: 2.0.1-1
+Homepage: https://jedisct1.github.io/minisign/
+Depends: libsodium
+Description: A dead simple tool to sign files and verify signatures
+Filename: ./minisign_2.0.1-1_aarch64.deb
+Size: 22920
+MD5sum: c2e4f9743b03b40674e38029e7aa91eb
+SHA1: 402d5174ac97e37962920a28ddb91e50a0f90e7b
+SHA256: 93a8180445836f9e1c56806d3fa6bbb05f8f58830b9de48ebe57ebc0fc16ae32
+
 Package: mongosh
 Architecture: aarch64
 Installed-Size: 15720
