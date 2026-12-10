@@ -1456,6 +1456,19 @@ MD5sum: 0dd557c242931f379f59abfd565a858e
 SHA1: e9e93a558e41aba8415f0fd98ac3799ec5fc68c8
 SHA256: 1198d2f8061c2187a465c200a16b283c9093ccfba5ee79c7792e44a3610f7ea0
 
+Package: libsrtp
+Architecture: aarch64
+Installed-Size: 240
+Maintainer: @termux
+Version: 2.8.3-1
+Homepage: https://github.com/cisco/libsrtp
+Description: Library for SRTP (Secure Realtime Transport Protocol)
+Filename: ./libsrtp_2.8.3-1_aarch64.deb
+Size: 45452
+MD5sum: d85ae84d642c6f3a7d18db2019f5b36f
+SHA1: 9059ef3cc914a758cd5c357b679fe8ea00e41875
+SHA256: 916d29eec9e1875ad9dc4157c23ef12b2e826eb73d3b11a8d685ca0fde157ac0
+
 Package: libtorrent-rasterbar
 Architecture: aarch64
 Installed-Size: 17228
