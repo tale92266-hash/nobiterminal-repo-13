@@ -2759,6 +2759,34 @@ MD5sum: 01b8b98fe2331ead40e17fb00471817e
 SHA1: d4fa185b604a948c20595b2ee1a5cd7e3b79ff02
 SHA256: b952f42c1abe5300b72f672b4aa22d5784d0031bd63ed5152475846fffa5fd6a
 
+Package: termux-api-static
+Architecture: aarch64
+Installed-Size: 48
+Maintainer: @termux
+Version: 0.60.1-1
+Homepage: https://wiki.termux.com/wiki/Termux:API
+Depends: termux-api (= 0.60.1-1)
+Description: Static libraries for termux-api
+Filename: ./termux-api-static_0.60.1-1_aarch64.deb
+Size: 6176
+MD5sum: 3a3ff937e653020f9842f980165cf017
+SHA1: bfa0ec007b43403bcebcdcae781e8092e9dd1c54
+SHA256: 4988d21c5ac4d1484179880bb3f8f477ca3ee34ff88f13eeeb0d82dd5e4da512
+
+Package: termux-api
+Architecture: aarch64
+Installed-Size: 364
+Maintainer: @termux
+Version: 0.60.1-1
+Homepage: https://wiki.termux.com/wiki/Termux:API
+Depends: bash, util-linux, termux-am (>= 0.8.0)
+Description: Termux API commands (install also the Termux:API app)
+Filename: ./termux-api_0.60.1-1_aarch64.deb
+Size: 30112
+MD5sum: 31fce776793fa1f3569f1b31e0524b5b
+SHA1: 41c83aae53b9916f29aab165f14ce4a75825b73a
+SHA256: 73f530b3c693bbd9ef4e0c2b042e4dcbed9d82f0fcf9563bd5ff61d82fac42a4
+
 Package: termux-apt-repo
 Architecture: all
 Installed-Size: 108
