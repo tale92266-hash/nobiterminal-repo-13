@@ -3174,6 +3174,20 @@ MD5sum: 383ebe6b1f88498f15eac6ff6364250d
 SHA1: 63d7feccb9f40de79903aff827f72860900367d6
 SHA256: 6007078f931f0ea6b7da577851170dd1da306b0098e2efe633ed6e9cc16ea0ff
 
+Package: vitetris
+Architecture: aarch64
+Installed-Size: 152
+Maintainer: @termux
+Version: 0.59.1-5
+Homepage: https://victornils.net/tetris/
+Depends: ncurses
+Description: Virtual terminal *tris clone
+Filename: ./vitetris_0.59.1-5_aarch64.deb
+Size: 45956
+MD5sum: 854e3ec0ffacc705978ac900cfbc2334
+SHA1: a5d266bbb204230d16307b8ff7033d8e8ff89560
+SHA256: 64b0865953cb958ecf8b84adbcd11dfa57dfc26fbf7e3bda2085839dbe5a5029
+
 Package: vulkan-headers
 Architecture: all
 Installed-Size: 41868
