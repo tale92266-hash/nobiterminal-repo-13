@@ -1526,6 +1526,20 @@ MD5sum: da9a8e44436a5b4e6f575c9444de7403
 SHA1: 8fc0542ff8ce858345726cfba390ad50550413c6
 SHA256: c98ce11b365d043b32b87387d73a678f6baf30c39f2aba339ea09370e53889aa
 
+Package: luajit-static
+Architecture: aarch64
+Installed-Size: 696
+Maintainer: @termux
+Version: 1:2.1.1795877850+gb82d612-1
+Homepage: https://luajit.org/
+Depends: luajit (= 1:2.1.1795877850+gb82d612-1)
+Description: Static libraries for luajit
+Filename: ./luajit-static_1:2.1.1795877850+gb82d612-1_aarch64.deb
+Size: 225992
+MD5sum: 8077c20e66b09163fd8e22473128ec94
+SHA1: f25c99be9cd03b5afe4ed726af9708881afbcba1
+SHA256: 38a1e4708edbb06efa546f7ecf7565ab10920cafa1b9572a3f5968847ffed367
+
 Package: luajit
 Architecture: aarch64
 Installed-Size: 1356
@@ -1540,6 +1554,21 @@ Size: 294736
 MD5sum: 21c8ba9adb9b12c76e9af9b72a69f06f
 SHA1: a5dd3058042fc2d9e40c0c2b0f0d3c982f848f62
 SHA256: d0455cb5b44260760c6a489d2bd307db95193e1282dcecdb2b384d8619d79412
+
+Package: luajit
+Architecture: aarch64
+Installed-Size: 1356
+Maintainer: @termux
+Version: 1:2.1.1795877850+gb82d612-1
+Homepage: https://luajit.org/
+Breaks: libluajit-dev, libluajit
+Replaces: libluajit-dev, libluajit
+Description: Just-In-Time Compiler for Lua
+Filename: ./luajit_1:2.1.1795877850+gb82d612-1_aarch64.deb
+Size: 294132
+MD5sum: 8906cd183dff97ec8e99cb806d9bb484
+SHA1: e598498704c2946e48568629d3e6f638798804ff
+SHA256: a09aa566950b5f304a4990946cb0551dc88f5f21bc44a191668b569695ad058b
 
 Package: luau
 Architecture: aarch64
@@ -1726,6 +1755,20 @@ Size: 71924
 MD5sum: 73086ce46fb45cd0eb1913cd1b2bb432
 SHA1: 0a6e424e522a49ba38173ac032c7a82b5046775b
 SHA256: 5e039e3f41f27b171792009f859afe490de5a7eebdddd921c251e8256de00ee2
+
+Package: mpv-mpris
+Architecture: aarch64
+Installed-Size: 100
+Maintainer: @Keytaro2
+Version: 1.3-1
+Homepage: https://github.com/hoyon/mpv-mpris
+Depends: ffmpeg, glib, mpv
+Description: MPRIS plugin for mpv
+Filename: ./mpv-mpris_1.3-1_aarch64.deb
+Size: 11832
+MD5sum: a0699d0d5ff5c2b8dea05c84bc2058d4
+SHA1: 76c33ad6c4942a68e19b24be7c4770d44761b106
+SHA256: 01f0943c8ff71a65a0522906b09b1ae174d303920b7bdc799370bffaae21ba89
 
 Package: mycli
 Architecture: aarch64
