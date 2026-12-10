@@ -2387,6 +2387,19 @@ MD5sum: 3abf1b37aa3392f0fffb592ea2c506a6
 SHA1: 23b69dd33b054633f8df32bbf5da7033e8b37ac8
 SHA256: 1632d400f24d16ff34cba3e2daf134103c6f564cc7ad49874bcf1befacb3e580
 
+Package: secure-delete
+Architecture: aarch64
+Installed-Size: 128
+Maintainer: @termux
+Version: 3.1-7
+Homepage: https://www.thc.org/
+Description: Secure file, disk, swap, memory erasure utilities
+Filename: ./secure-delete_3.1-7_aarch64.deb
+Size: 19352
+MD5sum: b1a05975fedd9b98f96ff687a60fe3d0
+SHA1: b60cf304979f772b850c76bb92ddb6822ef95cbb
+SHA256: 763f6fe0cda3f88b32fa7ad30d06064651c9f7c934d940608fd51ba8c6f6e45b
+
 Package: selene
 Architecture: aarch64
 Installed-Size: 6960
