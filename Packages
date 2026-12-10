@@ -922,6 +922,20 @@ MD5sum: 853613f15b1e922194e4cfac9c7ad0c8
 SHA1: 25a09d1d145a7b84682aa818cfa12e0ea9bfcd7d
 SHA256: b4a4871a3fbeba1c5471ad9769f7aec2f7707e1a1b915442a6057ac2c9ec47ea
 
+Package: jpegoptim
+Architecture: aarch64
+Installed-Size: 112
+Maintainer: @termux
+Version: 1.5.7-1
+Homepage: https://www.kokkonen.net/tjko/projects.html
+Depends: libjpeg-turbo
+Description: JPEG optimizer that recompresses image files to a smaller size, without losing any information
+Filename: ./jpegoptim_1.5.7-1_aarch64.deb
+Size: 25740
+MD5sum: e0c9e3ec2ce0999de2fcbe9958dfad7c
+SHA1: cba6d4864e699a64cf1b86abb3e2dc9317df5443
+SHA256: 1d62857be19e7612d4e04fa51b454ec12bd99ab6a89ec0e3ceb8e7bc1fe9f6e7
+
 Package: keychain
 Architecture: all
 Installed-Size: 160
