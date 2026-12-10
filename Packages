@@ -2430,6 +2430,36 @@ MD5sum: d44499eb83d6672a4a825cee04e35e00
 SHA1: c57cfa58a98e10731a11ba548c4737f7aa5b4d83
 SHA256: d7443aef20911ebafcdd57013a8290fa8c941d33585606ca530a5eb400c6971d
 
+Package: seafile-client-static
+Architecture: aarch64
+Installed-Size: 144
+Maintainer: @termux
+Version: 9.0.22-2
+Homepage: https://seafile.com
+Depends: seafile-client (= 9.0.22-2)
+Description: Static libraries for seafile-client
+Filename: ./seafile-client-static_9.0.22-2_aarch64.deb
+Size: 16552
+MD5sum: 1aba73b196eef737b5646b24a4536acc
+SHA1: 8103edb0f57d3306688dc0fa6f54690e0cde1743
+SHA256: 1a8024eb4d435dd0a8131778a5a91ee8fe2b24aaa96b0a84e4b14883fffd4aa8
+
+Package: seafile-client
+Architecture: aarch64
+Installed-Size: 672
+Maintainer: @termux
+Version: 9.0.22-2
+Homepage: https://seafile.com
+Breaks: seafile-client-dev, ccnet
+Depends: argon2, glib, libcurl, libevent, libjansson, libsearpc, libsqlite, libuuid, libwebsockets, openssl, python, zlib
+Replaces: seafile-client-dev, ccnet
+Description: Seafile is a file syncing and sharing software with file encryption and group sharing
+Filename: ./seafile-client_9.0.22-2_aarch64.deb
+Size: 163496
+MD5sum: 72e23e2a7d2edb528c56802517aa8e59
+SHA1: 4eb458bed7efd5d82fc535919063d63ffdf88fb8
+SHA256: adcf1c3aedb50813efd2cdbc04df01cc1ffb1ddd3a292513d3805d12a824410f
+
 Package: seccure
 Architecture: aarch64
 Installed-Size: 108
