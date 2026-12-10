@@ -3302,6 +3302,20 @@ MD5sum: d483993bfbfc556a506ebbf29c2533d2
 SHA1: 0f212b9f530ecec156fe172a80272f5e49e3b73d
 SHA256: d1fdbaadb351831e5db5f7db13acd2b65ea61d269d15f6f105ccb5511d5fe08d
 
+Package: woff2
+Architecture: aarch64
+Installed-Size: 392
+Maintainer: @termux
+Version: 1.0.3-1
+Homepage: https://www.w3.org/TR/WOFF2/
+Depends: brotli, libc++
+Description: font compression reference code
+Filename: ./woff2_1.0.3-1_aarch64.deb
+Size: 68256
+MD5sum: 2ebdf471eb07be9b160367d18b7415f6
+SHA1: 492243863f2f044966fd9e797ba9a8370444533c
+SHA256: baf86dd7b83bca1661068a588604c3c163e392c93da51bbc7063da7f19f572b8
+
 Package: xz-utils
 Architecture: aarch64
 Installed-Size: 228
